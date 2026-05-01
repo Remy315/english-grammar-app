@@ -1,0 +1,66 @@
+<view class="container">
+  <!-- 翻译模式切换 -->
+  <view class="mode-switch">
+    <view class="mode-item {{mode === 'en2zh' ? 'active' : ''}}" bindtap="switchMode" data-mode="en2zh">
+      <text>英文 → 中文</text>
+    </view>
+    <view class="mode-item {{mode === 'zh2en' ? 'active' : ''}}" bindtap="switchMode" data-mode="zh2en">
+      <text>中文 → 英文</text>
+    </view>
+  </view>
+
+  <!-- 输入文本 -->
+  <view class="card">
+    <view class="section-header">
+      <text class="section-title">{{mode === 'en2zh' ? '英文' : '中文'}}</text>
+      <text class="char-count">{{text.length}} / 5000</text>
+    </view>
+    <textarea
+      class="input-textarea"
+      placeholder="{{mode === 'en2zh' ? '请输入要翻译的英文...' : '请输入要翻译的中文...'}}"
+      maxlength="5000"
+      value="{{text}}"
+      bindinput="onTextInput"
+      auto-height
+      disabled="{{loading}}"
+    />
+    <button
+      class="btn-primary translate-btn"
+      bindtap="doTranslate"
+      disabled="{{!canSubmit || loading}}"
+      loading="{{loading}}"
+    >
+      {{loading ? '翻译中...' : '翻译'}}
+    </button>
+  </view>
+
+  <!-- 翻译结果 -->
+  <block wx:if="{{result}}">
+    <view class="card">
+      <view class="section-header">
+        <text class="section-title">{{mode === 'en2zh' ? '中文' : '英文'}}</text>
+        <text class="provider-label" wx:if="{{result.provider && result.provider !== 'cached'}}">
+          由 {{result.provider}} 提供
+        </text>
+      </view>
+      <view class="translation-result">{{result.translated}}</view>
+
+      <!-- 操作按钮 -->
+      <view class="action-bar">
+        <view class="action-btn" bindtap="copyResult">
+          <text>复制</text>
+        </view>
+        <view class="action-btn" bindtap="swapText">
+          <text>交换</text>
+        </view>
+      </view>
+    </view>
+  </block>
+
+  <!-- 错误提示 -->
+  <block wx:if="{{hasError}}">
+    <view class="card error-card">
+      <text class="error-message">{{errorMessage}}</text>
+    </view>
+  </block>
+</view>

@@ -1,0 +1,84 @@
+<view class="container">
+  <!-- 输入区域 -->
+  <view class="card">
+    <view class="section-header">
+      <text class="section-title">输入文本</text>
+      <text class="char-count">{{text.length}} / 5000</text>
+    </view>
+    <textarea
+      class="input-textarea"
+      placeholder="请输入要检查的英文文本..."
+      maxlength="5000"
+      value="{{text}}"
+      bindinput="onTextInput"
+      auto-height
+      disabled="{{loading}}"
+    />
+    <button
+      class="btn-primary check-btn"
+      bindtap="doCheck"
+      disabled="{{!canSubmit || loading}}"
+      loading="{{loading}}"
+    >
+      {{loading ? '检查中...' : '检查语法'}}
+    </button>
+  </view>
+
+  <!-- 错误提示区域 -->
+  <block wx:if="{{hasError}}">
+    <view class="card error-card">
+      <text class="error-message">{{errorMessage}}</text>
+    </view>
+  </block>
+
+  <!-- 检查结果 -->
+  <block wx:if="{{result}}">
+    <!-- 修正结果 -->
+    <view class="card">
+      <view class="section-header">
+        <text class="section-title">检查结果</text>
+        <text class="match-count">发现 {{result.matchCount}} 处问题</text>
+      </view>
+
+      <view class="result-section">
+        <text class="result-label">修正后文本：</text>
+        <view class="corrected-text">{{result.corrected}}</view>
+      </view>
+    </view>
+
+    <!-- 问题详情列表 -->
+    <view class="card">
+      <view class="section-title">问题详情</view>
+      <view
+        class="match-item"
+        wx:for="{{result.matches}}"
+        wx:key="index"
+        wx:for-item="match"
+      >
+        <view class="match-header">
+          <text class="match-tag tag tag-{{match.type === 'spelling' ? 'error' : 'warning'}}">
+            {{match.type === 'spelling' ? '拼写' : '语法'}}
+          </text>
+          <text class="match-original">{{match.original}}</text>
+          <text class="match-arrow">→</text>
+          <text class="match-replacement">{{match.replacement}}</text>
+        </view>
+        <text class="match-message">{{match.message}}</text>
+        <view class="match-context">
+          <text class="context-label">上下文：</text>
+          <text class="context-text">{{match.context}}</text>
+        </view>
+      </view>
+    </view>
+  </block>
+
+  <!-- 无错误提示 -->
+  <block wx:elif="{{checked && !hasError && !loading}}">
+    <view class="card">
+      <view class="success-result">
+        <text class="success-icon">✓</text>
+        <text class="success-text">未发现语法或拼写错误</text>
+      </view>
+    </view>
+  </block>
+</view>

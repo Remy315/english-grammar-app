@@ -1,0 +1,62 @@
+<view class="container">
+  <!-- 图片选择区域 -->
+  <view class="card">
+    <view class="image-picker" bindtap="chooseImage">
+      <image wx:if="{{imagePath}}" src="{{imagePath}}" mode="aspectFit" class="preview-image" />
+      <view wx:else class="picker-placeholder">
+        <text class="picker-icon">📷</text>
+        <text class="picker-text">点击选择图片</text>
+        <text class="picker-hint">支持 JPG、PNG、WebP 格式</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 语言选择 -->
+  <view class="card">
+    <view class="section-title">识别语言</view>
+    <picker mode="selector" range="{{languageList}}" range-key="name" value="{{languageIndex}}" bindchange="onLanguageChange">
+      <view class="picker-selector">
+        <text>{{languageList[languageIndex].name}}</text>
+        <text class="picker-arrow">›</text>
+      </view>
+    </picker>
+  </view>
+
+  <!-- 识别按钮 -->
+  <view class="card" wx:if="{{imagePath}}">
+    <button
+      class="btn-primary"
+      bindtap="doOCR"
+      disabled="{{!imagePath || loading}}"
+      loading="{{loading}}"
+    >
+      {{loading ? '识别中...' : '开始识别'}}
+    </button>
+  </view>
+
+  <!-- 识别结果 -->
+  <block wx:if="{{result}}">
+    <view class="card">
+      <view class="section-header">
+        <text class="section-title">识别结果</text>
+        <text class="confidence-text" wx:if="{{result.confidence}}">
+          置信度: {{result.confidence}}%
+        </text>
+      </view>
+      <view class="ocr-result">{{result.text}}</view>
+
+      <!-- 操作按钮 -->
+      <view class="action-bar">
+        <view class="action-btn" bindtap="copyResult">复制</view>
+        <view class="action-btn primary" bindtap="useForGrammar">检查语法</view>
+      </view>
+    </view>
+  </block>
+
+  <!-- 错误提示 -->
+  <block wx:if="{{hasError}}">
+    <view class="card error-card">
+      <text class="error-message">{{errorMessage}}</text>
+    </view>
+  </block>
+</view>

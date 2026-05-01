@@ -1,0 +1,120 @@
+/* 历史记录页面样式 */
+.container {
+  padding-bottom: 40rpx;
+}
+
+.filter-bar {
+  display: flex;
+  background: #ffffff;
+  padding: 16rpx 24rpx;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+
+.filter-item {
+  padding: 12rpx 24rpx;
+  margin-right: 16rpx;
+  border-radius: 24rpx;
+  font-size: 26rpx;
+  color: #666;
+  background: #f5f5f5;
+}
+
+.filter-item.active {
+  background: #e6f0fa;
+  color: var(--color-primary-dark);
+  font-weight: 600;
+}
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16rpx 24rpx;
+}
+
+.list-count {
+  font-size: 24rpx;
+  color: #999;
+}
+
+.clear-btn {
+  font-size: 24rpx;
+  color: #ff4d4f;
+}
+
+.clear-btn:active {
+  opacity: 0.7;
+}
+
+.record-list {
+  padding: 0 24rpx;
+}
+
+.record-item {
+  background: #ffffff;
+  border-radius: 12rpx;
+  padding: 24rpx;
+  margin-bottom: 16rpx;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.04);
+}
+
+.record-item:active {
+  opacity: 0.9;
+}
+
+.record-type {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12rpx;
+}
+
+.record-time {
+  font-size: 22rpx;
+  color: #bbb;
+}
+
+.record-original {
+  font-size: 28rpx;
+  color: #333;
+  display: block;
+  margin-bottom: 8rpx;
+  line-height: 1.5;
+}
+
+.record-result {
+  font-size: 26rpx;
+  color: #999;
+  display: block;
+  line-height: 1.5;
+}
+
+.record-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12rpx;
+  padding-top: 12rpx;
+  border-top: 1rpx solid #f0f0f0;
+}
+
+.delete-btn {
+  padding: 4rpx 16rpx;
+  font-size: 24rpx;
+  color: #ff4d4f;
+  background: #fff1f0;
+  border-radius: 6rpx;
+}
+
+.delete-btn:active {
+  background: #ffccc7;
+}
+
+.load-more {
+  text-align: center;
+  padding: 24rpx;
+}
+
+.load-more-text {
+  font-size: 24rpx;
+  color: #bbb;
+}

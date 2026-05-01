@@ -1,0 +1,182 @@
+/* 学习模式页面样式 */
+.container {
+  padding-bottom: 40rpx;
+}
+
+.learn-header {
+  margin-bottom: 24rpx;
+}
+
+.question-label {
+  font-size: 26rpx;
+  color: #999;
+  margin-bottom: 12rpx;
+  display: block;
+}
+
+.progress-bar {
+  height: 6rpx;
+  background: #f0f0f0;
+  border-radius: 3rpx;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--color-primary);
+  border-radius: 3rpx;
+  transition: width 0.3s;
+}
+
+.question-area {
+  padding: 20rpx;
+  background: #f8f9fa;
+  border-radius: 12rpx;
+  margin-bottom: 24rpx;
+}
+
+.question-text {
+  font-size: 32rpx;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* 选项区域 */
+.options-area {
+  margin-bottom: 24rpx;
+}
+
+.option-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20rpx 24rpx;
+  border: 2rpx solid #e8e8e8;
+  border-radius: 12rpx;
+  margin-bottom: 12rpx;
+  transition: all 0.2s;
+}
+
+.option-item:active {
+  border-color: var(--color-primary);
+}
+
+.option-item.selected {
+  border-color: var(--color-primary);
+  background: #FEF3E2;
+}
+
+.option-item.correct {
+  border-color: #52c41a;
+  background: #f0f9f0;
+}
+
+.option-item.wrong {
+  border-color: #ff4d4f;
+  background: #fff1f0;
+}
+
+.option-text {
+  font-size: 28rpx;
+  color: #333;
+  flex: 1;
+}
+
+.option-indicator {
+  font-size: 32rpx;
+  font-weight: bold;
+  margin-left: 12rpx;
+}
+
+.option-item.correct .option-indicator {
+  color: #52c41a;
+}
+
+.option-item.wrong .option-indicator {
+  color: #ff4d4f;
+}
+
+/* 填空区域 */
+.fill-area {
+  margin-bottom: 24rpx;
+}
+
+.fill-input {
+  width: 100%;
+  padding: 20rpx;
+  background: #f8f8f8;
+  border: 1rpx solid #e8e8e8;
+  border-radius: 12rpx;
+  font-size: 28rpx;
+  color: #333;
+}
+
+/* 反馈区域 */
+.feedback-area {
+  padding: 20rpx;
+  border-radius: 12rpx;
+  margin-bottom: 16rpx;
+}
+
+.feedback-area.correct {
+  background: #f0f9f0;
+  border: 1rpx solid #b7eb8f;
+}
+
+.feedback-area.wrong {
+  background: #fff1f0;
+  border: 1rpx solid #ffa39e;
+}
+
+.feedback-icon {
+  font-size: 30rpx;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 8rpx;
+}
+
+.feedback-area.correct .feedback-icon {
+  color: #52c41a;
+}
+
+.feedback-area.wrong .feedback-icon {
+  color: #ff4d4f;
+}
+
+.feedback-text {
+  font-size: 26rpx;
+  color: #333;
+  display: block;
+  margin-bottom: 8rpx;
+}
+
+.feedback-explanation {
+  font-size: 24rpx;
+  color: #666;
+  display: block;
+  line-height: 1.5;
+}
+
+/* 操作按钮 */
+.action-section {
+  padding: 0 24rpx;
+}
+
+.result-summary {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24rpx 0;
+}
+
+.result-score {
+  font-size: 28rpx;
+  color: #666;
+  margin-right: 16rpx;
+}
+
+.result-percentage {
+  font-size: 40rpx;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+}

@@ -1,0 +1,123 @@
+/* OCR页面样式 */
+.container {
+  padding-bottom: 40rpx;
+}
+
+.image-picker {
+  min-height: 300rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fafafa;
+  border: 2rpx dashed #ddd;
+  border-radius: 12rpx;
+  overflow: hidden;
+}
+
+.preview-image {
+  width: 100%;
+  height: 400rpx;
+}
+
+.picker-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60rpx 0;
+}
+
+.picker-icon {
+  font-size: 64rpx;
+  margin-bottom: 16rpx;
+}
+
+.picker-text {
+  font-size: 28rpx;
+  color: #666;
+  margin-bottom: 8rpx;
+}
+
+.picker-hint {
+  font-size: 24rpx;
+  color: #bbb;
+}
+
+/* 语言选择器 */
+.section-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 16rpx;
+}
+
+.picker-selector {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20rpx;
+  background: #f8f8f8;
+  border-radius: 8rpx;
+  font-size: 28rpx;
+  color: #333;
+}
+
+.picker-arrow {
+  color: #999;
+  font-size: 32rpx;
+}
+
+/* 识别结果 */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16rpx;
+}
+
+.confidence-text {
+  font-size: 24rpx;
+  color: #52c41a;
+}
+
+.ocr-result {
+  font-size: 28rpx;
+  color: #333;
+  line-height: 1.7;
+  padding: 16rpx;
+  background: #f8f9fa;
+  border-radius: 8rpx;
+  white-space: pre-wrap;
+}
+
+.action-bar {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 16rpx;
+}
+
+.action-btn {
+  padding: 8rpx 24rpx;
+  margin-left: 16rpx;
+  background: #f5f5f5;
+  border-radius: 8rpx;
+  font-size: 26rpx;
+  color: #666;
+}
+
+.action-btn.primary {
+  background: #e6f0fa;
+  color: var(--color-primary-dark);
+}
+
+.action-btn:active {
+  opacity: 0.7;
+}
+
+.error-card {
+  border-left: 6rpx solid #ff4d4f;
+}
+
+.error-message {
+  font-size: 26rpx;
+  color: #ff4d4f;
+}

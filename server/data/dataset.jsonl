@@ -1,0 +1,213 @@
+{"source":"He don't likes every day.","target":"He doesn't like every day.","rule":"combo_dont_doesnt","type":"grammar"}
+{"source":"He don't wants right now.","target":"He doesn't want right now.","rule":"combo_dont_doesnt","type":"grammar"}
+{"source":"He don't needs in the morning.","target":"He doesn't need in the morning.","rule":"combo_dont_doesnt","type":"grammar"}
+{"source":"He don't goes at school.","target":"He doesn't go at school.","rule":"combo_dont_doesnt","type":"grammar"}
+{"source":"He don't knows for fun.","target":"He doesn't know for fun.","rule":"combo_dont_doesnt","type":"grammar"}
+{"source":"She don't likes every day.","target":"She doesn't like every day.","rule":"combo_dont_doesnt","type":"grammar"}
+{"source":"She don't wants right now.","target":"She doesn't want right now.","rule":"combo_dont_doesnt","type":"grammar"}
+{"source":"She don't needs in the morning.","target":"She doesn't need in the morning.","rule":"combo_dont_doesnt","type":"grammar"}
+{"source":"She don't goes at school.","target":"She doesn't go at school.","rule":"combo_dont_doesnt","type":"grammar"}
+{"source":"She don't knows for fun.","target":"She doesn't know for fun.","rule":"combo_dont_doesnt","type":"grammar"}
+{"source":"It don't likes every day.","target":"It doesn't like every day.","rule":"combo_dont_doesnt","type":"grammar"}
+{"source":"It don't wants right now.","target":"It doesn't want right now.","rule":"combo_dont_doesnt","type":"grammar"}
+{"source":"It don't needs in the morning.","target":"It doesn't need in the morning.","rule":"combo_dont_doesnt","type":"grammar"}
+{"source":"It don't goes at school.","target":"It doesn't go at school.","rule":"combo_dont_doesnt","type":"grammar"}
+{"source":"It don't knows for fun.","target":"It doesn't know for fun.","rule":"combo_dont_doesnt","type":"grammar"}
+{"source":"I is happy.","target":"I am happy.","rule":"be_verb","type":"grammar"}
+{"source":"I is tired.","target":"I am tired.","rule":"be_verb","type":"grammar"}
+{"source":"I is ready.","target":"I am ready.","rule":"be_verb","type":"grammar"}
+{"source":"I is hungry.","target":"I am hungry.","rule":"be_verb","type":"grammar"}
+{"source":"I are happy.","target":"I am happy.","rule":"be_verb","type":"grammar"}
+{"source":"I are tired.","target":"I am tired.","rule":"be_verb","type":"grammar"}
+{"source":"I are ready.","target":"I am ready.","rule":"be_verb","type":"grammar"}
+{"source":"I are hungry.","target":"I am hungry.","rule":"be_verb","type":"grammar"}
+{"source":"He are happy.","target":"He is happy.","rule":"be_verb","type":"grammar"}
+{"source":"He are tired.","target":"He is tired.","rule":"be_verb","type":"grammar"}
+{"source":"He are ready.","target":"He is ready.","rule":"be_verb","type":"grammar"}
+{"source":"He are hungry.","target":"He is hungry.","rule":"be_verb","type":"grammar"}
+{"source":"She are happy.","target":"She is happy.","rule":"be_verb","type":"grammar"}
+{"source":"She are tired.","target":"She is tired.","rule":"be_verb","type":"grammar"}
+{"source":"She are ready.","target":"She is ready.","rule":"be_verb","type":"grammar"}
+{"source":"She are hungry.","target":"She is hungry.","rule":"be_verb","type":"grammar"}
+{"source":"It are happy.","target":"It is happy.","rule":"be_verb","type":"grammar"}
+{"source":"It are tired.","target":"It is tired.","rule":"be_verb","type":"grammar"}
+{"source":"It are ready.","target":"It is ready.","rule":"be_verb","type":"grammar"}
+{"source":"It are hungry.","target":"It is hungry.","rule":"be_verb","type":"grammar"}
+{"source":"They is happy.","target":"They are happy.","rule":"be_verb","type":"grammar"}
+{"source":"They is tired.","target":"They are tired.","rule":"be_verb","type":"grammar"}
+{"source":"They is ready.","target":"They are ready.","rule":"be_verb","type":"grammar"}
+{"source":"They is hungry.","target":"They are hungry.","rule":"be_verb","type":"grammar"}
+{"source":"We is happy.","target":"We are happy.","rule":"be_verb","type":"grammar"}
+{"source":"We is tired.","target":"We are tired.","rule":"be_verb","type":"grammar"}
+{"source":"We is ready.","target":"We are ready.","rule":"be_verb","type":"grammar"}
+{"source":"We is hungry.","target":"We are hungry.","rule":"be_verb","type":"grammar"}
+{"source":"You is happy.","target":"You are happy.","rule":"be_verb","type":"grammar"}
+{"source":"You is tired.","target":"You are tired.","rule":"be_verb","type":"grammar"}
+{"source":"You is ready.","target":"You are ready.","rule":"be_verb","type":"grammar"}
+{"source":"You is hungry.","target":"You are hungry.","rule":"be_verb","type":"grammar"}
+{"source":"He were happy.","target":"He was happy.","rule":"be_verb","type":"grammar"}
+{"source":"He were tired.","target":"He was tired.","rule":"be_verb","type":"grammar"}
+{"source":"He were ready.","target":"He was ready.","rule":"be_verb","type":"grammar"}
+{"source":"He were hungry.","target":"He was hungry.","rule":"be_verb","type":"grammar"}
+{"source":"She were happy.","target":"She was happy.","rule":"be_verb","type":"grammar"}
+{"source":"She were tired.","target":"She was tired.","rule":"be_verb","type":"grammar"}
+{"source":"She were ready.","target":"She was ready.","rule":"be_verb","type":"grammar"}
+{"source":"She were hungry.","target":"She was hungry.","rule":"be_verb","type":"grammar"}
+{"source":"It were happy.","target":"It was happy.","rule":"be_verb","type":"grammar"}
+{"source":"It were tired.","target":"It was tired.","rule":"be_verb","type":"grammar"}
+{"source":"It were ready.","target":"It was ready.","rule":"be_verb","type":"grammar"}
+{"source":"It were hungry.","target":"It was hungry.","rule":"be_verb","type":"grammar"}
+{"source":"I has a dog.","target":"I have a dog.","rule":"have_has","type":"grammar"}
+{"source":"I has a car.","target":"I have a car.","rule":"have_has","type":"grammar"}
+{"source":"I has some money.","target":"I have some money.","rule":"have_has","type":"grammar"}
+{"source":"I has an idea.","target":"I have an idea.","rule":"have_has","type":"grammar"}
+{"source":"He have a dog.","target":"He has a dog.","rule":"have_has","type":"grammar"}
+{"source":"He have a car.","target":"He has a car.","rule":"have_has","type":"grammar"}
+{"source":"He have some money.","target":"He has some money.","rule":"have_has","type":"grammar"}
+{"source":"He have an idea.","target":"He has an idea.","rule":"have_has","type":"grammar"}
+{"source":"She have a dog.","target":"She has a dog.","rule":"have_has","type":"grammar"}
+{"source":"She have a car.","target":"She has a car.","rule":"have_has","type":"grammar"}
+{"source":"She have some money.","target":"She has some money.","rule":"have_has","type":"grammar"}
+{"source":"She have an idea.","target":"She has an idea.","rule":"have_has","type":"grammar"}
+{"source":"It have a dog.","target":"It has a dog.","rule":"have_has","type":"grammar"}
+{"source":"It have a car.","target":"It has a car.","rule":"have_has","type":"grammar"}
+{"source":"It have some money.","target":"It has some money.","rule":"have_has","type":"grammar"}
+{"source":"It have an idea.","target":"It has an idea.","rule":"have_has","type":"grammar"}
+{"source":"They has a dog.","target":"They have a dog.","rule":"have_has","type":"grammar"}
+{"source":"They has a car.","target":"They have a car.","rule":"have_has","type":"grammar"}
+{"source":"They has some money.","target":"They have some money.","rule":"have_has","type":"grammar"}
+{"source":"They has an idea.","target":"They have an idea.","rule":"have_has","type":"grammar"}
+{"source":"We has a dog.","target":"We have a dog.","rule":"have_has","type":"grammar"}
+{"source":"We has a car.","target":"We have a car.","rule":"have_has","type":"grammar"}
+{"source":"We has some money.","target":"We have some money.","rule":"have_has","type":"grammar"}
+{"source":"We has an idea.","target":"We have an idea.","rule":"have_has","type":"grammar"}
+{"source":"You has a dog.","target":"You have a dog.","rule":"have_has","type":"grammar"}
+{"source":"You has a car.","target":"You have a car.","rule":"have_has","type":"grammar"}
+{"source":"You has some money.","target":"You have some money.","rule":"have_has","type":"grammar"}
+{"source":"You has an idea.","target":"You have an idea.","rule":"have_has","type":"grammar"}
+{"source":"He don't like it.","target":"He doesn't like it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"He don't know it.","target":"He doesn't know it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"He don't want it.","target":"He doesn't want it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"He don't have it.","target":"He doesn't have it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"She don't like it.","target":"She doesn't like it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"She don't know it.","target":"She doesn't know it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"She don't want it.","target":"She doesn't want it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"She don't have it.","target":"She doesn't have it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"It don't like it.","target":"It doesn't like it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"It don't know it.","target":"It doesn't know it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"It don't want it.","target":"It doesn't want it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"It don't have it.","target":"It doesn't have it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"They doesn't like it.","target":"They don't like it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"They doesn't know it.","target":"They don't know it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"They doesn't want it.","target":"They don't want it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"They doesn't have it.","target":"They don't have it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"We doesn't like it.","target":"We don't like it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"We doesn't know it.","target":"We don't know it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"We doesn't want it.","target":"We don't want it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"We doesn't have it.","target":"We don't have it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"I doesn't like it.","target":"I don't like it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"I doesn't know it.","target":"I don't know it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"I doesn't want it.","target":"I don't want it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"I doesn't have it.","target":"I don't have it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"You doesn't like it.","target":"You don't like it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"You doesn't know it.","target":"You don't know it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"You doesn't want it.","target":"You don't want it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"You doesn't have it.","target":"You don't have it.","rule":"dont_doesnt","type":"grammar"}
+{"source":"I want a apple.","target":"I want an apple.","rule":"a_to_an","type":"article"}
+{"source":"It is a apple.","target":"It is an apple.","rule":"a_to_an","type":"article"}
+{"source":"I want a orange.","target":"I want an orange.","rule":"a_to_an","type":"article"}
+{"source":"It is a orange.","target":"It is an orange.","rule":"a_to_an","type":"article"}
+{"source":"I want a egg.","target":"I want an egg.","rule":"a_to_an","type":"article"}
+{"source":"It is a egg.","target":"It is an egg.","rule":"a_to_an","type":"article"}
+{"source":"I want a idea.","target":"I want an idea.","rule":"a_to_an","type":"article"}
+{"source":"It is a idea.","target":"It is an idea.","rule":"a_to_an","type":"article"}
+{"source":"I want a hour.","target":"I want an hour.","rule":"a_to_an","type":"article"}
+{"source":"It is a hour.","target":"It is an hour.","rule":"a_to_an","type":"article"}
+{"source":"I want an banana.","target":"I want a banana.","rule":"an_to_a","type":"article"}
+{"source":"I want an book.","target":"I want a book.","rule":"an_to_a","type":"article"}
+{"source":"I want an university.","target":"I want a university.","rule":"an_to_a","type":"article"}
+{"source":"I want an european.","target":"I want a european.","rule":"an_to_a","type":"article"}
+{"source":"I want an dog.","target":"I want a dog.","rule":"an_to_a","type":"article"}
+{"source":"Please recieve it.","target":"Please receive it.","rule":"common_spelling","type":"spelling"}
+{"source":"I will recieve it.","target":"I will receive it.","rule":"common_spelling","type":"spelling"}
+{"source":"Did you recieve it?","target":"Did you receive it?","rule":"common_spelling","type":"spelling"}
+{"source":"Please definately it.","target":"Please definitely it.","rule":"common_spelling","type":"spelling"}
+{"source":"I will definately it.","target":"I will definitely it.","rule":"common_spelling","type":"spelling"}
+{"source":"Did you definately it?","target":"Did you definitely it?","rule":"common_spelling","type":"spelling"}
+{"source":"Please seperate it.","target":"Please separate it.","rule":"common_spelling","type":"spelling"}
+{"source":"I will seperate it.","target":"I will separate it.","rule":"common_spelling","type":"spelling"}
+{"source":"Did you seperate it?","target":"Did you separate it?","rule":"common_spelling","type":"spelling"}
+{"source":"Please occured it.","target":"Please occurred it.","rule":"common_spelling","type":"spelling"}
+{"source":"I will occured it.","target":"I will occurred it.","rule":"common_spelling","type":"spelling"}
+{"source":"Did you occured it?","target":"Did you occurred it?","rule":"common_spelling","type":"spelling"}
+{"source":"Please tommorow it.","target":"Please tomorrow it.","rule":"common_spelling","type":"spelling"}
+{"source":"I will tommorow it.","target":"I will tomorrow it.","rule":"common_spelling","type":"spelling"}
+{"source":"Did you tommorow it?","target":"Did you tomorrow it?","rule":"common_spelling","type":"spelling"}
+{"source":"Please beleive it.","target":"Please believe it.","rule":"common_spelling","type":"spelling"}
+{"source":"I will beleive it.","target":"I will believe it.","rule":"common_spelling","type":"spelling"}
+{"source":"Did you beleive it?","target":"Did you believe it?","rule":"common_spelling","type":"spelling"}
+{"source":"Please acheive it.","target":"Please achieve it.","rule":"common_spelling","type":"spelling"}
+{"source":"I will acheive it.","target":"I will achieve it.","rule":"common_spelling","type":"spelling"}
+{"source":"Did you acheive it?","target":"Did you achieve it?","rule":"common_spelling","type":"spelling"}
+{"source":"Please adress it.","target":"Please address it.","rule":"common_spelling","type":"spelling"}
+{"source":"I will adress it.","target":"I will address it.","rule":"common_spelling","type":"spelling"}
+{"source":"Did you adress it?","target":"Did you address it?","rule":"common_spelling","type":"spelling"}
+{"source":"Please embarass it.","target":"Please embarrass it.","rule":"common_spelling","type":"spelling"}
+{"source":"I will embarass it.","target":"I will embarrass it.","rule":"common_spelling","type":"spelling"}
+{"source":"Did you embarass it?","target":"Did you embarrass it?","rule":"common_spelling","type":"spelling"}
+{"source":"Please environement it.","target":"Please environment it.","rule":"common_spelling","type":"spelling"}
+{"source":"I will environement it.","target":"I will environment it.","rule":"common_spelling","type":"spelling"}
+{"source":"Did you environement it?","target":"Did you environment it?","rule":"common_spelling","type":"spelling"}
+{"source":"Please goverment it.","target":"Please government it.","rule":"common_spelling","type":"spelling"}
+{"source":"I will goverment it.","target":"I will government it.","rule":"common_spelling","type":"spelling"}
+{"source":"Did you goverment it?","target":"Did you government it?","rule":"common_spelling","type":"spelling"}
+{"source":"Please occassion it.","target":"Please occasion it.","rule":"common_spelling","type":"spelling"}
+{"source":"I will occassion it.","target":"I will occasion it.","rule":"common_spelling","type":"spelling"}
+{"source":"Did you occassion it?","target":"Did you occasion it?","rule":"common_spelling","type":"spelling"}
+{"source":"Please suprise it.","target":"Please surprise it.","rule":"common_spelling","type":"spelling"}
+{"source":"I will suprise it.","target":"I will surprise it.","rule":"common_spelling","type":"spelling"}
+{"source":"Did you suprise it?","target":"Did you surprise it?","rule":"common_spelling","type":"spelling"}
+{"source":"I have went there before.","target":"I have gone there before.","rule":"tense_perfect","type":"grammar"}
+{"source":"She have went home.","target":"She have gone home.","rule":"tense_perfect","type":"grammar"}
+{"source":"I have wrote there before.","target":"I have written there before.","rule":"tense_perfect","type":"grammar"}
+{"source":"She have wrote home.","target":"She have written home.","rule":"tense_perfect","type":"grammar"}
+{"source":"I have saw there before.","target":"I have seen there before.","rule":"tense_perfect","type":"grammar"}
+{"source":"She have saw home.","target":"She have seen home.","rule":"tense_perfect","type":"grammar"}
+{"source":"I have took there before.","target":"I have taken there before.","rule":"tense_perfect","type":"grammar"}
+{"source":"She have took home.","target":"She have taken home.","rule":"tense_perfect","type":"grammar"}
+{"source":"I have ate there before.","target":"I have eaten there before.","rule":"tense_perfect","type":"grammar"}
+{"source":"She have ate home.","target":"She have eaten home.","rule":"tense_perfect","type":"grammar"}
+{"source":"I has went there before.","target":"I has gone there before.","rule":"tense_perfect","type":"grammar"}
+{"source":"She has went home.","target":"She has gone home.","rule":"tense_perfect","type":"grammar"}
+{"source":"I has wrote there before.","target":"I has written there before.","rule":"tense_perfect","type":"grammar"}
+{"source":"She has wrote home.","target":"She has written home.","rule":"tense_perfect","type":"grammar"}
+{"source":"I has saw there before.","target":"I has seen there before.","rule":"tense_perfect","type":"grammar"}
+{"source":"She has saw home.","target":"She has seen home.","rule":"tense_perfect","type":"grammar"}
+{"source":"I have came there before.","target":"I have come there before.","rule":"tense_perfect","type":"grammar"}
+{"source":"She have came home.","target":"She have come home.","rule":"tense_perfect","type":"grammar"}
+{"source":"I have did there before.","target":"I have done there before.","rule":"tense_perfect","type":"grammar"}
+{"source":"She have did home.","target":"She have done home.","rule":"tense_perfect","type":"grammar"}
+{"source":"There are many.","target":"There are many.","rule":"homophone","type":"grammar"}
+{"source":"Their house is big.","target":"Their house is big.","rule":"homophone","type":"grammar"}
+{"source":"They're happy.","target":"They're happy.","rule":"homophone","type":"grammar"}
+{"source":"They're going.","target":"They're going.","rule":"homophone","type":"grammar"}
+{"source":"You're welcome.","target":"You're welcome.","rule":"homophone","type":"grammar"}
+{"source":"You're right.","target":"You're right.","rule":"homophone","type":"grammar"}
+{"source":"It's a cat.","target":"It's a cat.","rule":"homophone","type":"grammar"}
+{"source":"It's mine.","target":"It's mine.","rule":"homophone","type":"grammar"}
+{"source":"This is more better.","target":"This is better.","rule":"comparative","type":"grammar"}
+{"source":"It is more bigger.","target":"It is bigger.","rule":"comparative","type":"grammar"}
+{"source":"She is more smarter.","target":"She is smarter.","rule":"comparative","type":"grammar"}
+{"source":"He runs more faster.","target":"He runs faster.","rule":"comparative","type":"grammar"}
+{"source":"This is most easiest.","target":"This is easiest.","rule":"superlative","type":"grammar"}
+{"source":"She is most happiest.","target":"She is happiest.","rule":"superlative","type":"grammar"}
+{"source":"I have many informations.","target":"I have much information.","rule":"countable","type":"grammar"}
+{"source":"He gave many advices.","target":"He gave much advice.","rule":"countable","type":"grammar"}
+{"source":"We need many equipments.","target":"We need much equipment.","rule":"countable","type":"grammar"}
+{"source":"She has many luggages.","target":"She has much luggage.","rule":"countable","type":"grammar"}
+{"source":"There is much books.","target":"There are many books.","rule":"countable","type":"grammar"}
+{"source":"I have much friends.","target":"I have many friends.","rule":"countable","type":"grammar"}
+{"source":"Many water is needed.","target":"Much water is needed.","rule":"countable","type":"grammar"}
+{"source":"I have many homework.","target":"I have much homework.","rule":"countable","type":"grammar"}
+{"source":"She has a furniture.","target":"She has furniture.","rule":"countable","type":"grammar"}
+{"source":"He gave me an advice.","target":"He gave me some advice.","rule":"countable","type":"grammar"}

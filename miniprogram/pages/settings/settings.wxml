@@ -1,0 +1,78 @@
+<view class="container">
+  <!-- 主题设置 -->
+  <view class="card">
+    <view class="section-title">主题设置</view>
+    <view class="setting-item">
+      <text class="setting-label">深色模式</text>
+      <switch
+        checked="{{theme === 'dark'}}"
+        bindchange="switchTheme"
+        color="#F5A623"
+      />
+    </view>
+  </view>
+
+  <!-- 功能设置 -->
+  <view class="card">
+    <view class="section-title">功能设置</view>
+    <view class="setting-item">
+      <text class="setting-label">每页历史记录数</text>
+      <view class="setting-input-group">
+        <input
+          class="setting-input"
+          type="number"
+          value="{{historyLimit}}"
+          bindinput="onHistoryLimitChange"
+          maxlength="3"
+        />
+        <text class="setting-unit">条</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 数据管理 -->
+  <view class="card">
+    <view class="section-title">数据管理</view>
+    <view class="setting-item">
+      <text class="setting-label">缓存数据</text>
+      <text class="setting-value">{{cacheSize}}</text>
+    </view>
+    <view class="setting-item">
+      <text class="setting-label">清除缓存</text>
+      <view class="setting-action" bindtap="clearCache">
+        <text class="action-text danger">清除</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 关于 -->
+  <view class="card">
+    <view class="section-title">关于</view>
+    <view class="setting-item">
+      <text class="setting-label">版本</text>
+      <text class="setting-value">{{appVersion}}</text>
+    </view>
+    <view class="setting-item" bindtap="showAbout">
+      <text class="setting-label">关于 GrammarFloat</text>
+      <text class="setting-arrow">›</text>
+    </view>
+  </view>
+
+  <!-- 协议信息 -->
+  <view class="card">
+    <view class="section-title">协议信息</view>
+    <view class="setting-item" bindtap="openPrivacyPolicy">
+      <text class="setting-label">隐私政策</text>
+      <text class="setting-arrow">›</text>
+    </view>
+    <view class="setting-item" bindtap="openUserAgreement">
+      <text class="setting-label">用户协议</text>
+      <text class="setting-arrow">›</text>
+    </view>
+  </view>
+
+  <!-- 底部版本信息 -->
+  <view class="footer-info">
+    <text class="footer-api-url">API: {{apiUrl}}</text>
+  </view>
+</view>

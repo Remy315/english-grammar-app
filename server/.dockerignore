@@ -1,0 +1,11 @@
+node_modules
+dist
+.git
+.gitignore
+*.md
+*.log
+.env.example
+install.bat
+install-sqlite.ps1
+TEST_README.md
+drizzle.config.ts

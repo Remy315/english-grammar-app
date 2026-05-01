@@ -1,0 +1,153 @@
+/* 语法检查页面样式 */
+.container {
+  padding-bottom: 40rpx;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16rpx;
+}
+
+.section-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 16rpx;
+}
+
+.char-count {
+  font-size: 24rpx;
+  color: #999;
+}
+
+.input-textarea {
+  width: 100%;
+  min-height: 200rpx;
+  padding: 20rpx;
+  background: #f8f8f8;
+  border: 1rpx solid #e8e8e8;
+  border-radius: 12rpx;
+  font-size: 28rpx;
+  color: #333;
+  line-height: 1.6;
+}
+
+.check-btn {
+  margin-top: 20rpx;
+}
+
+/* 错误卡片 */
+.error-card {
+  border-left: 6rpx solid #ff4d4f;
+}
+
+.error-message {
+  font-size: 26rpx;
+  color: #ff4d4f;
+}
+
+/* 结果区域 */
+.result-section {
+  margin-top: 12rpx;
+}
+
+.result-label {
+  font-size: 26rpx;
+  color: #999;
+  display: block;
+  margin-bottom: 8rpx;
+}
+
+.corrected-text {
+  font-size: 28rpx;
+  color: #333;
+  line-height: 1.6;
+  padding: 16rpx;
+  background: #f0f9f0;
+  border-radius: 8rpx;
+}
+
+.match-count {
+  font-size: 24rpx;
+  color: #e67e22;
+  font-weight: 500;
+}
+
+/* 问题项 */
+.match-item {
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+
+.match-item:last-child {
+  border-bottom: none;
+}
+
+.match-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8rpx;
+}
+
+.match-tag {
+  margin-right: 12rpx;
+}
+
+.match-original {
+  font-size: 28rpx;
+  color: #ff4d4f;
+  text-decoration: line-through;
+  margin-right: 8rpx;
+}
+
+.match-arrow {
+  font-size: 24rpx;
+  color: #999;
+  margin-right: 8rpx;
+}
+
+.match-replacement {
+  font-size: 28rpx;
+  color: #52c41a;
+  font-weight: 600;
+}
+
+.match-message {
+  font-size: 26rpx;
+  color: #666;
+  display: block;
+  margin-bottom: 8rpx;
+}
+
+.match-context {
+  font-size: 24rpx;
+  color: #999;
+  background: #f8f8f8;
+  padding: 8rpx 12rpx;
+  border-radius: 6rpx;
+}
+
+.context-label {
+  color: #999;
+}
+
+/* 成功结果 */
+.success-result {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32rpx 0;
+}
+
+.success-icon {
+  font-size: 64rpx;
+  color: #52c41a;
+  margin-bottom: 16rpx;
+}
+
+.success-text {
+  font-size: 28rpx;
+  color: #666;
+}
