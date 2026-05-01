@@ -46,11 +46,11 @@ App({
         this.globalData.apiBaseUrl = 'http://127.0.0.1:9091';
       } else {
         // ⚠️ 上架前替换为你的微信云托管域名（必须 HTTPS）
-        this.globalData.apiBaseUrl = 'https://你的云托管域名';
+        this.globalData.apiBaseUrl = 'https://english-grammar-api1-253085-9-1427930358.sh.run.tcloudbase.com';
       }
     } catch (e) {
       // 默认使用云托管域名
-      this.globalData.apiBaseUrl = 'https://你的云托管域名';
+      this.globalData.apiBaseUrl = 'https://english-grammar-api1-253085-9-1427930358.sh.run.tcloudbase.com';
     }
   },
 
