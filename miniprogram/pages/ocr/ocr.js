@@ -22,6 +22,20 @@ Page({
     hasError: false,
     errorMessage: '',
     result: null,
+    themeClass: '',
+  },
+
+  onLoad() {
+    this.setThemeClass();
+  },
+
+  onShow() {
+    this.setThemeClass();
+  },
+
+  setThemeClass() {
+    const app = getApp();
+    this.setData({ themeClass: app.getThemeClass() });
   },
 
   chooseImage() {

@@ -55,8 +55,8 @@ export const buildAssetUrl = (url?: string | null, w?: number, h?: number): stri
 
 /**
  * 将UTC时间字符串转换为本地时间字符串
- * @param utcDateStr UTC时间字符串，格式如：2025-11-26T01:49:48.009573
- * @returns 本地时间字符串，格式如：2025-11-26 08:49:48
+ * @param utcDateStr UTC时间字符串，格式如：2026-11-26T01:49:48.009573
+ * @returns 本地时间字符串，格式如：2026-11-26 08:49:48
  */
 export const convertToLocalTimeStr = (utcDateStr: string): string => {
   if (!utcDateStr) {

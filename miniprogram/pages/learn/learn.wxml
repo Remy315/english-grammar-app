@@ -1,4 +1,4 @@
-<view class="container">
+<view class="container {{themeClass}}">
   <!-- 题目卡片 -->
   <view class="card">
     <view class="learn-header">
@@ -55,8 +55,9 @@
     <!-- 空状态 -->
     <block wx:elif="{{questions.length === 0 && !loading}}">
       <view class="empty-state">
-        <text class="empty-icon">📝</text>
+        <text class="empty-icon">🐶</text>
         <text class="empty-text">暂无练习题</text>
+        <text class="empty-subtext">先完成一些语法检查再来吧 🐾</text>
       </view>
     </block>
   </view>

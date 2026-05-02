@@ -20,7 +20,7 @@
   <view class="result-card">
     <!-- 头部 -->
     <view class="card-header">
-      <text class="card-title">✏️ 语法纠正</text>
+      <text class="card-title">🐾 语法纠正</text>
       <text class="card-close" bindtap="closeResult">✕</text>
     </view>
 

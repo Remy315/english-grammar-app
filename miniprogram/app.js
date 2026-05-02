@@ -1,5 +1,5 @@
 /**
- * GrammarFloat 微信小程序
+ * Grammar汪 微信小程序
  * 入口文件 - 云开发版本
  */
 App({
@@ -48,5 +48,23 @@ App({
   // 获取 API 服务地址（云开发版本）
   getApiBaseUrl() {
     return '☁️ 云开发 (无需服务器)'
+  },
+
+  // 获取当前主题类名
+  getThemeClass() {
+    return this.globalData.theme === 'dark' ? 'dark' : ''
+  },
+
+  // 切换主题并通知所有页面
+  setTheme(theme) {
+    this.globalData.theme = theme
+    wx.setStorageSync('theme', theme)
+    // 获取当前页面栈，刷新所有页面的主题状态
+    const pages = getCurrentPages()
+    pages.forEach(page => {
+      if (page.setThemeClass) {
+        page.setThemeClass()
+      }
+    })
   },
 })

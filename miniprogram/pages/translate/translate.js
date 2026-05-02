@@ -13,13 +13,24 @@ Page({
     hasError: false,
     errorMessage: '',
     result: null,
+    themeClass: '',
   },
 
   onLoad(options) {
+    this.setThemeClass();
     if (options && options.text) {
       const text = decodeURIComponent(options.text);
       this.setData({ text, canSubmit: text.trim().length > 0 });
     }
+  },
+
+  onShow() {
+    this.setThemeClass();
+  },
+
+  setThemeClass() {
+    const app = getApp();
+    this.setData({ themeClass: app.getThemeClass() });
   },
 
   onTextInput(e) {

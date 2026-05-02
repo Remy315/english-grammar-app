@@ -1,10 +1,16 @@
 /** Grammar汪 全局样式 - 极简高级风 **/
 
+/* 🎨 Grammar汪 灵动卡片版 - 全局样式 */
+/* 配色：米白底 + 橙→粉渐变 + 狗爪点缀 */
+
 /* CSS变量定义 */
 page {
   --color-primary: #F5A623;
   --color-primary-light: #F7B84D;
   --color-primary-dark: #D4891A;
+  --color-gradient-start: #F5A623;
+  --color-gradient-end: #FF8C69;
+  --color-paw: #F0E6D3;
   --color-success: #34C759;
   --color-warning: #FF9500;
   --color-error: #FF3B30;
@@ -16,9 +22,11 @@ page {
   --color-text-muted: #A1A1A6;
   --color-border: #E5E5EA;
   --color-card-shadow: rgba(0, 0, 0, 0.04);
+  --color-card-shadow-hover: rgba(245, 166, 35, 0.15);
   --radius-sm: 8rpx;
   --radius-md: 16rpx;
-  --radius-lg: 24rpx;
+  --radius-lg: 20rpx;
+  --radius-xl: 24rpx;
   --font-size-xs: 22rpx;
   --font-size-sm: 26rpx;
   --font-size-md: 30rpx;
@@ -42,17 +50,63 @@ page {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", sans-serif;
   font-size: var(--font-size-md);
   color: var(--color-text);
-  background-color: var(--color-bg);
   line-height: 1.5;
 }
 
+/* 页面容器 - 自带背景色（支持深色模式级联） */
+.page-container,
+.container {
+  background: var(--color-bg);
+  min-height: 100vh;
+}
+
 /* 卡片容器 */
+/* 🐾 全局动效 - keyframes */
+@keyframes pawFloat {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-10rpx) rotate(5deg); }
+}
+
+@keyframes bounceIn {
+  0% { transform: scale(0); opacity: 0; }
+  60% { transform: scale(1.1); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes popIn {
+  0% { transform: scale(0.5); opacity: 0; }
+  70% { transform: scale(1.05); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes shimmer {
+  0% { left: -50%; }
+  100% { left: 150%; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12rpx); }
+}
+
+@keyframes placeholderBounce {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.7; }
+}
+
+@keyframes shake {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-1deg); }
+  75% { transform: rotate(1deg); }
+}
+
+/* 卡片容器 - 更大圆角 + 柔和阴影 */
 .card {
   background: var(--color-bg-white);
-  border-radius: var(--radius-lg);
+  border-radius: var(--radius-xl);
   padding: var(--spacing-md);
   margin: var(--spacing-sm) var(--spacing-md);
-  box-shadow: 0 2rpx 12rpx var(--color-card-shadow);
+  box-shadow: 0 4rpx 16rpx var(--color-card-shadow);
 }
 
 /* 页面标题 */
@@ -174,6 +228,12 @@ page {
   color: var(--color-text-muted);
 }
 
+.empty-subtext {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  margin-top: 8rpx;
+}
+
 /* 错误状态 */
 .error-state {
   display: flex;
@@ -258,4 +318,105 @@ page {
   z-index: 9999;
   max-width: 70%;
   text-align: center;
+}
+
+/* ===== 🌙 深色模式覆盖 ===== */
+/* dark 类加在页面根容器 view 上，CSS变量向下级联 */
+.dark {
+  --color-primary: #F5A623;
+  --color-primary-light: #F7B84D;
+  --color-primary-dark: #D4891A;
+  --color-gradient-start: #F5A623;
+  --color-gradient-end: #FF8C69;
+  --color-bg: #1C1C1E;
+  --color-bg-white: #2C2C2E;
+  --color-text: #F5F5F7;
+  --color-text-secondary: #A1A1A6;
+  --color-text-muted: #6E6E73;
+  --color-border: #38383A;
+  --color-card-shadow: rgba(0, 0, 0, 0.25);
+  --color-card-shadow-hover: rgba(245, 166, 35, 0.3);
+}
+
+.dark .card {
+  background: var(--color-bg-white);
+}
+
+.dark .feature-item {
+  background: var(--color-bg-white);
+}
+
+.dark .brand-badge {
+  background: linear-gradient(135deg, #3A3020, #3A2820);
+}
+
+.dark .footer-paw-line {
+  opacity: 0.1;
+}
+
+.dark .input-textarea {
+  background: #1C1C1E;
+  border-color: #38383A;
+  color: #F5F5F7;
+}
+
+.dark .input-textarea:focus {
+  border-color: #F5A623;
+  background: #2C2C2E;
+}
+
+.dark .corrected-text {
+  background: linear-gradient(135deg, #1A2E1A, #1A2E1A);
+}
+
+.dark .empty-subtext,
+.dark .empty-text {
+  color: var(--color-text-muted);
+}
+
+/* 深色模式下的选项样式 */
+.dark .option-item.selected {
+  background: #3A3020;
+}
+
+.dark .option-item.correct {
+  background: #1A2E1A;
+  border-color: #2E7D32;
+}
+
+.dark .option-item.wrong {
+  background: #2E1A1A;
+  border-color: #C62828;
+}
+
+.dark .setting-input {
+  background: #1C1C1E;
+  color: #F5F5F7;
+}
+
+.dark .filter-item {
+  background: #1C1C1E;
+}
+
+.dark .filter-item.active {
+  background: linear-gradient(135deg, #3A3020, #3A2820) !important;
+}
+
+.dark .btn-secondary {
+  background: #1C1C1E;
+  border-color: #38383A;
+  color: #F5F5F7;
+}
+
+.dark .btn-secondary:active {
+  background: #2C2C2E;
+}
+
+.dark .match-context {
+  background: #1C1C1E;
+}
+
+.dark .action-btn.secondary {
+  background: #1C1C1E;
+  color: #F5F5F7;
 }

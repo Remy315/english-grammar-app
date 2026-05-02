@@ -20,9 +20,10 @@
 }
 
 .filter-item.active {
-  background: #e6f0fa;
+  background: linear-gradient(135deg, #FEF3E2, #FFE4C4);
   color: var(--color-primary-dark);
   font-weight: 600;
+  box-shadow: 0 2rpx 8rpx rgba(245, 166, 35, 0.15);
 }
 
 .list-header {
@@ -52,10 +53,16 @@
 
 .record-item {
   background: #ffffff;
-  border-radius: 12rpx;
+  border-radius: var(--radius-lg);
   padding: 24rpx;
   margin-bottom: 16rpx;
-  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.04);
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.04);
+  transition: all 0.2s;
+}
+
+.record-item:active {
+  transform: scale(0.98);
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.06);
 }
 
 .record-item:active {
@@ -107,6 +114,22 @@
 
 .delete-btn:active {
   background: #ffccc7;
+}
+
+/* 空状态动画 */
+.empty-state .empty-icon {
+  animation: float 3s ease-in-out infinite;
+}
+
+.empty-state .empty-text {
+  color: var(--color-gradient-start);
+  font-weight: 500;
+}
+
+.empty-subtext {
+  font-size: 24rpx;
+  color: var(--color-text-muted);
+  margin-top: 8rpx;
 }
 
 .load-more {

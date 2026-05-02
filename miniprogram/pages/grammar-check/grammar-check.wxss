@@ -1,8 +1,9 @@
-/* 语法检查页面样式 */
+/* 🐾 语法检查页面 - 灵动卡片版 */
 .container {
   padding-bottom: 40rpx;
 }
 
+/* ===== 标题区域 ===== */
 .section-header {
   display: flex;
   justify-content: space-between;
@@ -10,75 +11,126 @@
   margin-bottom: 16rpx;
 }
 
+.section-title-wrap {
+  display: flex;
+  align-items: center;
+}
+
+.section-icon {
+  font-size: 28rpx;
+  margin-right: 8rpx;
+}
+
 .section-title {
   font-size: 30rpx;
   font-weight: 600;
-  color: #333;
-  margin-bottom: 16rpx;
+  color: var(--color-text);
+  margin-bottom: 0;
 }
 
 .char-count {
   font-size: 24rpx;
-  color: #999;
+  color: var(--color-text-muted);
 }
 
+/* ===== 输入框 - 聚焦渐变边框 ===== */
 .input-textarea {
   width: 100%;
   min-height: 200rpx;
-  padding: 20rpx;
-  background: #f8f8f8;
-  border: 1rpx solid #e8e8e8;
-  border-radius: 12rpx;
-  font-size: 28rpx;
-  color: #333;
+  padding: 24rpx;
+  background: #FAFAFA;
+  border: 2rpx solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: 30rpx;
+  color: var(--color-text);
   line-height: 1.6;
+  transition: all 0.3s;
 }
 
+.input-textarea:focus {
+  border-color: var(--color-gradient-start);
+  box-shadow: 0 0 0 4rpx rgba(245, 166, 35, 0.12);
+  background: #FFFFFF;
+}
+
+/* placeholder 跳动 */
+.input-textarea::placeholder {
+  animation: placeholderBounce 2s ease-in-out infinite;
+}
+
+/* ===== 检查按钮 - 渐变 + 弹性 ===== */
 .check-btn {
-  margin-top: 20rpx;
+  margin-top: 24rpx;
+  background: linear-gradient(135deg, var(--color-gradient-start), var(--color-gradient-end));
+  color: #FFFFFF;
+  border: none;
+  border-radius: var(--radius-md);
+  padding: 24rpx;
+  font-size: 32rpx;
+  font-weight: 700;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 6rpx 20rpx rgba(245, 166, 35, 0.3);
+  transition: all 0.2s;
 }
 
-/* 错误卡片 */
+.check-btn:not([disabled]):active {
+  transform: scale(0.97);
+  box-shadow: 0 2rpx 8rpx rgba(245, 166, 35, 0.2);
+}
+
+.check-btn[disabled] {
+  opacity: 0.4;
+  box-shadow: none;
+}
+
+.check-btn[loading] {
+  animation: shake 0.5s ease-in-out infinite;
+}
+
+/* ===== 错误卡片 ===== */
 .error-card {
-  border-left: 6rpx solid #ff4d4f;
+  border-left: 6rpx solid var(--color-error);
 }
 
 .error-message {
   font-size: 26rpx;
-  color: #ff4d4f;
+  color: var(--color-error);
 }
 
-/* 结果区域 */
+/* ===== 结果区域 ===== */
 .result-section {
   margin-top: 12rpx;
 }
 
 .result-label {
   font-size: 26rpx;
-  color: #999;
+  color: var(--color-text-muted);
   display: block;
   margin-bottom: 8rpx;
 }
 
 .corrected-text {
-  font-size: 28rpx;
-  color: #333;
+  font-size: 30rpx;
+  color: var(--color-text);
   line-height: 1.6;
-  padding: 16rpx;
-  background: #f0f9f0;
-  border-radius: 8rpx;
+  padding: 20rpx;
+  background: linear-gradient(135deg, #F0FFF0, #E8F5E9);
+  border-radius: var(--radius-sm);
+  border-left: 6rpx solid var(--color-success);
 }
 
 .match-count {
   font-size: 24rpx;
-  color: #e67e22;
+  color: var(--color-gradient-start);
   font-weight: 500;
 }
 
-/* 问题项 */
+/* ===== 问题项 ===== */
 .match-item {
   padding: 20rpx 0;
-  border-bottom: 1rpx solid #f0f0f0;
+  border-bottom: 1rpx solid var(--color-border);
+  animation: popIn 0.3s ease-out;
 }
 
 .match-item:last-child {
@@ -89,6 +141,13 @@
   display: flex;
   align-items: center;
   margin-bottom: 8rpx;
+  flex-wrap: wrap;
+}
+
+.match-paw {
+  font-size: 22rpx;
+  margin-right: 8rpx;
+  opacity: 0.5;
 }
 
 .match-tag {
@@ -97,7 +156,7 @@
 
 .tag-error {
   background: #fff1f0;
-  color: #ff4d4f;
+  color: var(--color-error);
   padding: 2rpx 12rpx;
   border-radius: 6rpx;
   font-size: 22rpx;
@@ -121,57 +180,65 @@
 
 .match-original {
   font-size: 28rpx;
-  color: #ff4d4f;
+  color: var(--color-error);
   text-decoration: line-through;
   margin-right: 8rpx;
 }
 
 .match-arrow {
   font-size: 24rpx;
-  color: #999;
+  color: var(--color-text-muted);
   margin-right: 8rpx;
 }
 
 .match-replacement {
   font-size: 28rpx;
-  color: #52c41a;
+  color: var(--color-success);
   font-weight: 600;
 }
 
 .match-message {
   font-size: 26rpx;
-  color: #666;
+  color: var(--color-text-secondary);
   display: block;
   margin-bottom: 8rpx;
 }
 
 .match-context {
   font-size: 24rpx;
-  color: #999;
+  color: var(--color-text-muted);
   background: #f8f8f8;
   padding: 8rpx 12rpx;
-  border-radius: 6rpx;
+  border-radius: var(--radius-sm);
 }
 
 .context-label {
-  color: #999;
+  color: var(--color-text-muted);
 }
 
-/* 成功结果 */
+/* ===== 成功结果 ===== */
 .success-result {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 32rpx 0;
+  padding: 48rpx 0;
+  animation: popIn 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
 }
 
 .success-icon {
-  font-size: 64rpx;
-  color: #52c41a;
+  font-size: 72rpx;
   margin-bottom: 16rpx;
 }
 
 .success-text {
-  font-size: 28rpx;
-  color: #666;
+  font-size: 30rpx;
+  color: var(--color-success);
+  font-weight: 600;
+  margin-bottom: 8rpx;
+}
+
+.success-subtext {
+  font-size: 26rpx;
+  color: var(--color-gradient-start);
+  font-weight: 500;
 }

@@ -1,41 +1,60 @@
-<view class="container">
+<view class="container {{themeClass}}">
   <view class="card">
     <view class="policy-section">
-      <text class="policy-title">隐私政策</text>
-      <text class="policy-update">更新日期：2025年1月1日</text>
-      <text class="policy-text">GrammarFloat（以下简称"本应用"）深知个人信息对您的重要性，并会尽全力保护您的个人信息安全可靠。本隐私政策将向您说明本应用如何收集、使用和保护您的个人信息。</text>
+      <text class="policy-title">🐾 隐私政策</text>
+      <text class="policy-update">更新日期：2026年1月1日</text>
+      <text class="policy-text">Grammar汪（以下简称"本应用"或"我们"）深知个人信息对您的重要性，我们承诺将严格遵守法律法规，以合法、正当、必要和诚信的原则处理您的个人信息。本隐私政策将向您说明本应用如何收集、使用、存储和保护您的个人信息。</text>
     </view>
 
     <view class="policy-section">
-      <text class="policy-title">1. 信息收集</text>
-      <text class="policy-text">1.1 您主动提供的信息：当您使用语法检查、翻译等功能时，您输入的文本内容将被发送至服务器进行处理。</text>
-      <text class="policy-text">1.2 设备信息：我们会收集您的设备型号、操作系统版本等基本信息，用于优化服务体验。</text>
-      <text class="policy-text">1.3 使用记录：我们会保存您的历史查询记录，以便您随时查看。</text>
+      <text class="policy-title">一、信息收集</text>
+      <text class="policy-text-sub">我们仅会出于本政策所述目的，收集和使用您的个人信息：</text>
+      <text class="policy-text"><text class="policy-num">1.</text> 您主动提交的内容：当您使用语法检查、翻译、图片识别等功能时，您输入的文本或上传的图片将被发送至服务器进行处理，处理完成后我们会向您返回结果。</text>
+      <text class="policy-text"><text class="policy-num">2.</text> 设备信息：为保障基本功能正常运行、优化服务体验，我们会收集您的设备型号、操作系统版本等基本信息。这些信息无法单独识别特定自然人身份。</text>
+      <text class="policy-text"><text class="policy-num">3.</text> 使用记录：我们会保存您的历史查询记录（包括语法检查记录、翻译记录等），以便您随时查看和管理。您可以在历史页面删除单条记录，或在设置页面清除全部数据。</text>
     </view>
 
     <view class="policy-section">
-      <text class="policy-title">2. 信息使用</text>
-      <text class="policy-text">2.1 提供核心功能：使用您提交的文本进行语法检查和翻译。</text>
-      <text class="policy-text">2.2 服务优化：分析使用数据以改进服务质量和用户体验。</text>
-      <text class="policy-text">2.3 我们不会将您的个人信息用于任何与上述目的无关的用途。</text>
+      <text class="policy-title">二、信息使用</text>
+      <text class="policy-text"><text class="policy-num">1.</text> 核心功能服务：使用您提交的文本或图片进行语法检查、翻译、文字识别等处理。</text>
+      <text class="policy-text"><text class="policy-num">2.</text> 服务优化：匿名化分析使用数据，以改进服务质量和用户体验。</text>
+      <text class="policy-text"><text class="policy-num">3.</text> 我们不会将您的个人信息用于任何与本政策所述目的无关的用途。如后续需要变更处理目的，我们将再次征得您的明示同意。</text>
     </view>
 
     <view class="policy-section">
-      <text class="policy-title">3. 信息存储与保护</text>
-      <text class="policy-text">3.1 我们采用业界通行的安全技术措施保护您的数据安全。</text>
-      <text class="policy-text">3.2 您的数据将仅存储在服务器本地数据库中，不会与第三方分享。</text>
-      <text class="policy-text">3.3 您可以随时在设置页面清除本地缓存数据。</text>
+      <text class="policy-title">三、信息存储与保护</text>
+      <text class="policy-text"><text class="policy-num">1.</text> 存储方式：您的数据存储于安全可靠的云服务器中，采用加密传输（HTTPS）保障数据在传输过程中的安全。</text>
+      <text class="policy-text"><text class="policy-num">2.</text> 存储期限：我们仅在为您提供服务的必要期限内保留您的数据。当您主动删除或注销账户后，我们将在合理期限内删除或匿名化处理您的个人信息。</text>
+      <text class="policy-text"><text class="policy-num">3.</text> 安全措施：我们采用行业通行技术措施（如防火墙、数据加密、访问权限控制等）保护您的数据安全，防止数据被非法访问、泄露或篡改。</text>
+      <text class="policy-text"><text class="policy-num">4.</text> 数据自主权：您可以随时在设置页面清除本地缓存，也可在历史页面删除单条记录，充分掌控您的数据。</text>
     </view>
 
     <view class="policy-section">
-      <text class="policy-title">4. 第三方服务</text>
-      <text class="policy-text">本应用的翻译功能可能使用第三方翻译API（如Google Translate、LibreTranslate等），这些服务将仅在您主动使用时传输您输入的文本。这些第三方服务遵循其各自的隐私政策。</text>
+      <text class="policy-title">四、信息共享与披露</text>
+      <text class="policy-text"><text class="policy-num">1.</text> 我们承诺不会将您的个人信息出售或出租给任何第三方。</text>
+      <text class="policy-text"><text class="policy-num">2.</text> 本应用的翻译和语法检查功能使用了第三方API服务（如大语言模型API等），这些服务仅在您主动使用时传输必要的数据进行处理。第三方服务提供商需遵循其各自的保密义务，且仅可为本应用提供服务之目的处理您的数据。</text>
+      <text class="policy-text"><text class="policy-num">3.</text> 以下情形除外：法律、法规或有权机关要求；保护本应用及其他用户合法权益所必需。</text>
     </view>
 
     <view class="policy-section">
-      <text class="policy-title">5. 联系我们</text>
-      <text class="policy-text">如果您对本隐私政策有任何疑问，请通过以下方式联系我们：</text>
-      <text class="policy-text">邮箱：privacy@grammarfloat.com</text>
+      <text class="policy-title">五、您享有的权利</text>
+      <text class="policy-text">根据相关法律法规，您享有以下个人信息相关权利：</text>
+      <text class="policy-text"><text class="policy-num">1.</text> 查阅权：您可以在本应用的历史记录中查看您的使用记录。</text>
+      <text class="policy-text"><text class="policy-num">2.</text> 删除权：您可以在历史页面删除单条记录，或在设置页面清除全部缓存数据。</text>
+      <text class="policy-text"><text class="policy-num">3.</text> 撤回同意权：您可以通过更改设备设置或卸载本应用来撤回对本隐私政策的同意。</text>
+      <text class="policy-text"><text class="policy-num">4.</text> 注销权：您可以通过卸载本应用或联系我们停止使用服务，我们将根据您的要求处理您的数据。</text>
+    </view>
+
+    <view class="policy-section">
+      <text class="policy-title">六、隐私政策更新</text>
+      <text class="policy-text">我们可能会根据法律法规的变化或服务更新适时修订本隐私政策。重大变更时，我们将在应用内显著位置通知您（如弹窗提示或在首页公告）。修改后的政策自公布之日起生效。建议您定期查阅本页面了解最新信息。</text>
+    </view>
+
+    <view class="policy-section">
+      <text class="policy-title">七、联系我们</text>
+      <text class="policy-text">如您对本隐私政策有任何疑问、意见或投诉，请通过以下方式与我们联系：</text>
+      <text class="policy-text highlight">📧 邮箱：grammardog@163.com</text>
+      <text class="policy-text" style="margin-top: 12rpx; color: var(--color-text-muted); font-size: 24rpx;">我们将在收到您请求后的 15 个工作日内予以答复。</text>
     </view>
   </view>
   <floating-btn />

@@ -1,42 +1,58 @@
-<view class="container">
+<view class="container {{themeClass}}">
   <view class="card">
     <view class="policy-section">
-      <text class="policy-title">用户协议</text>
-      <text class="policy-update">更新日期：2025年1月1日</text>
-      <text class="policy-text">欢迎使用 GrammarFloat（以下简称"本应用"）。在使用本应用前，请您仔细阅读以下协议条款。使用本应用即表示您同意接受本协议的所有条款。</text>
+      <text class="policy-title">🐾 用户协议</text>
+      <text class="policy-update">更新日期：2026年1月1日</text>
+      <text class="policy-text">欢迎使用 Grammar汪（以下简称"本应用"）。在开始使用本应用前，请您仔细阅读并充分理解本协议的全部内容。您点击同意或开始使用本应用，即视为您已阅读并同意接受本协议的所有条款。</text>
     </view>
 
     <view class="policy-section">
-      <text class="policy-title">1. 服务说明</text>
-      <text class="policy-text">1.1 本应用提供英语语法检查、翻译、学习模式等功能。</text>
-      <text class="policy-text">1.2 本应用的服务是基于"现状"和"可用"的原则提供的。</text>
-      <text class="policy-text">1.3 我们有权根据业务发展需要，随时调整、变更或中断服务内容。</text>
+      <text class="policy-title">一、服务说明</text>
+      <text class="policy-text"><text class="policy-num">1.</text> 本应用是一款智能英语语法检查与翻译辅助工具，主要提供语法检查、中英文翻译、学习模式、图片文字识别等功能。</text>
+      <text class="policy-text"><text class="policy-num">2.</text> 本应用的服务按"现状"和"可用"原则提供，我们会尽力保障服务的稳定性和准确性，但不对每次处理结果的绝对准确性做出承诺。</text>
+      <text class="policy-text"><text class="policy-num">3.</text> 我们有权根据产品发展规划，适时调整、更新或优化服务内容。重大变更前，我们将在应用内进行公告。</text>
     </view>
 
     <view class="policy-section">
-      <text class="policy-title">2. 用户行为规范</text>
-      <text class="policy-text">2.1 您承诺不利用本应用从事任何违法违规活动。</text>
-      <text class="policy-text">2.2 您不得使用本应用传输任何非法、有害、威胁、辱骂、骚扰、诽谤、低俗或违反社会公德的内容。</text>
-      <text class="policy-text">2.3 您不得试图破坏本应用的服务安全，包括但不限于攻击服务器、注入恶意代码等。</text>
+      <text class="policy-title">二、用户行为规范</text>
+      <text class="policy-text"><text class="policy-num">1.</text> 您承诺不利用本应用从事任何违反中华人民共和国法律法规的活动。</text>
+      <text class="policy-text"><text class="policy-num">2.</text> 您不得使用本应用传输任何非法、有害、威胁、辱骂、骚扰、诽谤、低俗、淫秽或违反社会公序良俗的内容。</text>
+      <text class="policy-text"><text class="policy-num">3.</text> 您不得试图破坏本应用的服务安全，包括但不限于攻击服务器、注入恶意代码、逆向工程或破解应用等行为。</text>
+      <text class="policy-text"><text class="policy-num">4.</text> 如您违反上述行为规范，我们有权立即暂停或终止向您提供服务，并保留追究法律责任的权利。</text>
     </view>
 
     <view class="policy-section">
-      <text class="policy-title">3. 知识产权</text>
-      <text class="policy-text">3.1 本应用的所有权、运营权及相关知识产权归 GrammarFloat 团队所有。</text>
-      <text class="policy-text">3.2 您在使用本应用过程中产生的文本内容，其知识产权归您所有。</text>
-      <text class="policy-text">3.3 未经我们书面许可，您不得复制、修改、发布或商业利用本应用的任何部分。</text>
+      <text class="policy-title">三、知识产权</text>
+      <text class="policy-text"><text class="policy-num">1.</text> 本应用的名称、图标、界面设计、源代码及相关知识产权归 Grammar汪 团队所有，受著作权法、商标法等相关法律保护。</text>
+      <text class="policy-text"><text class="policy-num">2.</text> 您在使用本应用过程中提交的原始文本内容，其知识产权归您或内容权利人所有。</text>
+      <text class="policy-text"><text class="policy-num">3.</text> 未经我们书面许可，您不得以任何形式复制、修改、分发、出租、出售或商业利用本应用的任何部分。</text>
     </view>
 
     <view class="policy-section">
-      <text class="policy-title">4. 免责声明</text>
-      <text class="policy-text">4.1 本应用提供的语法检查和翻译结果仅供参考，不保证100%准确。</text>
-      <text class="policy-text">4.2 对于因使用或无法使用本应用造成的任何直接或间接损失，我们不承担赔偿责任。</text>
-      <text class="policy-text">4.3 本应用可能包含第三方链接，我们对第三方服务的内容和可用性不承担责任。</text>
+      <text class="policy-title">四、免责声明</text>
+      <text class="policy-text"><text class="policy-num">1.</text> 本应用提供的语法检查、翻译和识别结果由人工智能模型生成，仅供参考和学习使用，不构成专业建议。对于重要文件，建议您结合人工审核进行确认。</text>
+      <text class="policy-text"><text class="policy-num">2.</text> 在法律允许的最大范围内，对于因使用或无法使用本应用造成的任何直接、间接、附带或后果性损失，我们不承担赔偿责任。</text>
+      <text class="policy-text"><text class="policy-num">3.</text> 本应用可能包含指向第三方服务的链接，我们对第三方服务的内容、可用性及隐私保护不承担责任。</text>
     </view>
 
     <view class="policy-section">
-      <text class="policy-title">5. 协议修改</text>
-      <text class="policy-text">我们保留随时修改本协议的权利。修改后的协议将在应用内公布，继续使用本应用即表示您接受修改后的协议。</text>
+      <text class="policy-title">五、账户与数据</text>
+      <text class="policy-text"><text class="policy-num">1.</text> 本应用当前版本不强制要求注册账户，您的使用数据主要存储在您的设备本地。</text>
+      <text class="policy-text"><text class="policy-num">2.</text> 如未来增加账户系统，我们将按照隐私政策的约定保护您的账户信息安全。</text>
+      <text class="policy-text"><text class="policy-num">3.</text> 您可以随时通过卸载本应用或联系我们来停止使用服务。</text>
+    </view>
+
+    <view class="policy-section">
+      <text class="policy-title">六、协议更新与适用法律</text>
+      <text class="policy-text"><text class="policy-num">1.</text> 我们保留随时修改本协议的权利。修改后的协议将在应用内公布，重大修改会通过弹窗等方式通知您。继续使用本应用即表示您接受修改后的协议。</text>
+      <text class="policy-text"><text class="policy-num">2.</text> 本协议的订立、执行和解释均适用中华人民共和国法律。如双方发生争议，应首先友好协商解决；协商不成的，可向有管辖权的人民法院提起诉讼。</text>
+    </view>
+
+    <view class="policy-section">
+      <text class="policy-title">七、联系方式</text>
+      <text class="policy-text">如您对本协议有任何疑问或建议，请通过以下方式与我们联系：</text>
+      <text class="policy-text highlight">📧 邮箱：grammardog@163.com</text>
+      <text class="policy-text" style="margin-top: 12rpx; color: var(--color-text-muted); font-size: 24rpx;">我们将在收到您请求后的 15 个工作日内予以答复。</text>
     </view>
   </view>
   <floating-btn />

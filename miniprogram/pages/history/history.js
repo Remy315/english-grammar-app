@@ -13,16 +13,24 @@ Page({
     currentPage: 0,
     pageSize: 20,
     activeTab: 'all', // all | grammar | translate
+    themeClass: '',
   },
 
   onLoad() {
+    this.setThemeClass();
     this.loadHistory();
   },
 
   onShow() {
-    // 每次显示页面时刷新数据（无论是否有数据）
+    this.setThemeClass();
+    // 每次显示页面时刷新数据
     this.setData({ currentPage: 0, records: [], hasMore: true });
     this.loadHistory();
+  },
+
+  setThemeClass() {
+    const app = getApp();
+    this.setData({ themeClass: app.getThemeClass() });
   },
 
   onPullDownRefresh() {

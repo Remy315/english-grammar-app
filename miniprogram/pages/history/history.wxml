@@ -1,4 +1,4 @@
-<view class="container">
+<view class="container {{themeClass}}">
   <!-- 类型筛选 -->
   <view class="filter-bar">
     <view class="filter-item {{activeTab === 'all' ? 'active' : ''}}" bindtap="switchTab" data-tab="all">
@@ -54,8 +54,9 @@
   <!-- 空状态 -->
   <block wx:elif="{{!loading}}">
     <view class="empty-state">
-      <text class="empty-icon">📋</text>
-      <text class="empty-text">暂无历史记录</text>
+      <text class="empty-icon">🐶</text>
+      <text class="empty-text">还没有历史记录哦</text>
+      <text class="empty-subtext">快去检查一段语法吧 🐾</text>
     </view>
   </block>
 

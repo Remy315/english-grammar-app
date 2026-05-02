@@ -1,8 +1,11 @@
-<view class="container">
+<view class="container {{themeClass}}">
   <!-- 输入区域 -->
   <view class="card">
     <view class="section-header">
-      <text class="section-title">输入文本</text>
+      <view class="section-title-wrap">
+        <text class="section-icon">🐾</text>
+        <text class="section-title">输入文本</text>
+      </view>
       <text class="char-count">{{text.length}} / 5000</text>
     </view>
     <textarea
@@ -20,14 +23,14 @@
       disabled="{{!canSubmit || loading}}"
       loading="{{loading}}"
     >
-      {{loading ? '检查中...' : '检查语法'}}
+      {{loading ? '检查中...' : '🚀 检查语法  ✨'}}
     </button>
   </view>
 
   <!-- 错误提示区域 -->
   <block wx:if="{{hasError}}">
     <view class="card error-card">
-      <text class="error-message">{{errorMessage}}</text>
+      <text class="error-message">😕 {{errorMessage}}</text>
     </view>
   </block>
 
@@ -36,7 +39,10 @@
     <!-- 修正结果 -->
     <view class="card">
       <view class="section-header">
-        <text class="section-title">检查结果</text>
+        <view class="section-title-wrap">
+          <text class="section-icon">🐶</text>
+          <text class="section-title">检查结果</text>
+        </view>
         <text class="match-count">发现 {{result.matchCount || 0}} 处问题</text>
       </view>
 
@@ -56,6 +62,7 @@
         wx:for-item="match"
       >
         <view class="match-header">
+          <text class="match-paw">🐾</text>
           <text class="match-tag tag tag-{{match.type === 'spelling' ? 'error' : match.type === 'punctuation' || match.type === 'capitalization' ? 'info' : 'warning'}}">
             {{match.type === 'spelling' ? '拼写' : match.type === 'punctuation' ? '标点' : match.type === 'capitalization' ? '大写' : match.type === 'style' ? '风格' : '语法'}}
           </text>
@@ -76,8 +83,9 @@
   <block wx:elif="{{checked && !hasError && !loading}}">
     <view class="card">
       <view class="success-result">
-        <text class="success-icon">✓</text>
-        <text class="success-text">未发现语法或拼写错误</text>
+        <text class="success-icon">🐶</text>
+        <text class="success-text">✓ 未发现语法或拼写错误</text>
+        <text class="success-subtext">继续加油！🐾</text>
       </view>
     </view>
   </block>

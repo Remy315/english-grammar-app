@@ -1,4 +1,4 @@
-# GrammarFloat 微信小程序部署说明
+# Grammar汪 微信小程序部署说明
 
 ## 项目结构
 

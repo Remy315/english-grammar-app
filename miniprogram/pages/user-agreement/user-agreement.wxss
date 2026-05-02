@@ -1,4 +1,4 @@
-/* 用户协议页面样式 */
+/* 🐾 用户协议页面样式 */
 .container {
   padding: 16rpx;
 }
@@ -8,24 +8,44 @@
 }
 
 .policy-title {
-  font-size: 32rpx;
+  font-size: 34rpx;
   font-weight: 700;
-  color: #333;
+  color: var(--color-text);
   display: block;
-  margin-bottom: 12rpx;
+  margin-bottom: 16rpx;
+  letter-spacing: 1rpx;
 }
 
 .policy-update {
   font-size: 24rpx;
-  color: #999;
+  color: var(--color-text-muted);
   display: block;
   margin-bottom: 20rpx;
 }
 
 .policy-text {
   font-size: 28rpx;
-  color: #555;
-  line-height: 1.8;
+  color: var(--color-text-secondary);
+  line-height: 1.9;
   white-space: pre-line;
   display: block;
+  margin-bottom: 10rpx;
+  padding-left: 4rpx;
+}
+
+.policy-num {
+  font-size: 28rpx;
+  color: var(--color-gradient-start);
+  font-weight: 700;
+  margin-right: 6rpx;
+}
+
+.policy-text.highlight {
+  font-size: 30rpx;
+  color: var(--color-primary-dark);
+  font-weight: 600;
+  padding: 16rpx;
+  background: #FEF3E2;
+  border-radius: var(--radius-sm);
+  margin: 12rpx 0;
 }

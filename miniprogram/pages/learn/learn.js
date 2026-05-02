@@ -17,10 +17,21 @@ Page({
     percentage: 0,
     canSubmit: false,
     loading: false,
+    themeClass: '',
   },
 
   onLoad() {
+    this.setThemeClass();
     this.loadQuestions();
+  },
+
+  onShow() {
+    this.setThemeClass();
+  },
+
+  setThemeClass() {
+    const app = getApp();
+    this.setData({ themeClass: app.getThemeClass() });
   },
 
   loadQuestions() {

@@ -1,57 +1,56 @@
-<view class="page-container">
+<view class="page-container {{themeClass}}">
+  <!-- 🐾 狗爪装饰背景 -->
+  <view class="paw-bg">
+    <text class="paw-bg-item paw-1">🐾</text>
+    <text class="paw-bg-item paw-2">🐾</text>
+    <text class="paw-bg-item paw-3">🐾</text>
+  </view>
+
   <!-- 顶部品牌区 -->
   <view class="brand-section">
     <view class="brand-avatar">
-      <text class="brand-avatar-text">汪</text>
+      <text class="brand-avatar-text">🐶</text>
     </view>
     <text class="brand-name">Grammar汪</text>
     <text class="brand-tagline">智能语法检查 · 翻译助手</text>
+    <view class="brand-badge">
+      <text class="brand-badge-text">✨ 灵动卡片版</text>
+    </view>
   </view>
 
   <!-- 功能菜单 -->
   <view class="feature-grid">
     <view class="feature-item" bindtap="goToGrammarCheck">
       <view class="feature-icon grammar">
-        <text class="icon-text">✓</text>
+        <text class="icon-text">🐾</text>
       </view>
       <view class="feature-content">
         <text class="feature-name">语法检查</text>
         <text class="feature-desc">检查拼写和语法错误</text>
       </view>
-      <text class="feature-arrow">›</text>
+      <text class="feature-arrow">→</text>
     </view>
 
     <view class="feature-item" bindtap="goToTranslate">
       <view class="feature-icon translate">
-        <text class="icon-text">译</text>
+        <text class="icon-text">🌐</text>
       </view>
       <view class="feature-content">
         <text class="feature-name">翻译</text>
         <text class="feature-desc">中英文互译</text>
       </view>
-      <text class="feature-arrow">›</text>
+      <text class="feature-arrow">→</text>
     </view>
 
     <view class="feature-item" bindtap="goToLearn">
       <view class="feature-icon learn">
-        <text class="icon-text">学</text>
+        <text class="icon-text">📖</text>
       </view>
       <view class="feature-content">
         <text class="feature-name">学习模式</text>
         <text class="feature-desc">通过练习提升语法</text>
       </view>
-      <text class="feature-arrow">›</text>
-    </view>
-
-    <view class="feature-item" bindtap="goToHistory">
-      <view class="feature-icon history">
-        <text class="icon-text">历</text>
-      </view>
-      <view class="feature-content">
-        <text class="feature-name">历史记录</text>
-        <text class="feature-desc">查看使用记录</text>
-      </view>
-      <text class="feature-arrow">›</text>
+      <text class="feature-arrow">→</text>
     </view>
 
     <view class="feature-item" bindtap="goToOCR">
@@ -62,29 +61,19 @@
         <text class="feature-name">图片识别</text>
         <text class="feature-desc">从图片中提取文字</text>
       </view>
-      <text class="feature-arrow">›</text>
-    </view>
-
-    <view class="feature-item" bindtap="goToSettings">
-      <view class="feature-icon settings">
-        <text class="icon-text">⚙</text>
-      </view>
-      <view class="feature-content">
-        <text class="feature-name">设置</text>
-        <text class="feature-desc">个性化配置</text>
-      </view>
-      <text class="feature-arrow">›</text>
+      <text class="feature-arrow">→</text>
     </view>
   </view>
 
   <!-- 底部信息 -->
   <view class="footer-info">
+    <view class="footer-paw-line">🐾 🐾 🐾</view>
     <view class="footer-links">
       <text class="footer-link" bindtap="goToPrivacyPolicy">隐私政策</text>
       <text class="footer-sep">|</text>
       <text class="footer-link" bindtap="goToUserAgreement">用户协议</text>
     </view>
-    <text class="footer-copy">Grammar汪 © 2025</text>
+    <text class="footer-copy">Grammar汪 © 2026</text>
   </view>
   <floating-btn />
 </view>

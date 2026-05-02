@@ -1,4 +1,21 @@
 /**
  * 用户协议页面
  */
-Page({});
+Page({
+  data: {
+    themeClass: '',
+  },
+
+  onLoad() {
+    this.setThemeClass();
+  },
+
+  onShow() {
+    this.setThemeClass();
+  },
+
+  setThemeClass() {
+    const app = getApp();
+    this.setData({ themeClass: app.getThemeClass() });
+  },
+});

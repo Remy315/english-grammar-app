@@ -1,5 +1,5 @@
 /**
- * GrammarFloat 工具函数
+ * Grammar汪 工具函数
  */
 
 /**

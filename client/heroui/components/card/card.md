@@ -111,7 +111,7 @@ export default function CardExample() {
         <Card.Body className="mb-4">
           <View className="gap-1 mb-2">
             <Card.Title className="text-pink-500">$450</Card.Title>
-            <Card.Title>Living room Sofa • Collection 2025</Card.Title>
+            <Card.Title>Living room Sofa • Collection 2026</Card.Title>
           </View>
           <Card.Description>
             This sofa is perfect for modern tropical spaces, baroque inspired

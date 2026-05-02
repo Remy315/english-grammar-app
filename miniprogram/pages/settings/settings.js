@@ -10,9 +10,11 @@ Page({
     apiUrl: '',
     appVersion: '1.0.0',
     cacheSize: '计算中...',
+    themeClass: '',
   },
 
   onLoad() {
+    this.setThemeClass();
     this.setData({
       theme: app.globalData.theme,
       historyLimit: app.globalData.historyLimit,
@@ -21,15 +23,20 @@ Page({
     this.calculateCacheSize();
   },
 
+  onShow() {
+    this.setThemeClass();
+  },
+
+  setThemeClass() {
+    const app = getApp();
+    this.setData({ themeClass: app.getThemeClass() });
+  },
+
   // 主题切换
   switchTheme(e) {
     const theme = e.detail.value ? 'dark' : 'light';
     this.setData({ theme });
-    app.globalData.theme = theme;
-    wx.setStorageSync('theme', theme);
-
-    // 实际项目中可以动态切换全局样式
-    wx.showToast({ title: theme === 'dark' ? '已切换为深色模式' : '已切换为浅色模式', icon: 'none' });
+    getApp().setTheme(theme);
   },
 
   // 历史记录条数设置
@@ -69,8 +76,8 @@ Page({
   // 关于页面
   showAbout() {
     wx.showModal({
-      title: '关于 GrammarFloat',
-      content: 'GrammarFloat 是一款智能英语语法检查与翻译助手。\n版本 1.0.0\n基于微信小程序 + Express.js',
+      title: '关于 Grammar汪',
+      content: 'Grammar汪 是一款智能英语语法检查与翻译助手。\n版本 1.0.0\n🐱 汪～ 让你的英语更流畅！',
       showCancel: false,
     });
   },

@@ -15,7 +15,7 @@
   justify-content: space-between;
   align-items: center;
   padding: 24rpx 0;
-  border-bottom: 1rpx solid #f0f0f0;
+  border-bottom: 1rpx solid var(--color-border);
 }
 
 .setting-item:last-child {
@@ -24,12 +24,12 @@
 
 .setting-label {
   font-size: 28rpx;
-  color: #333;
+  color: var(--color-text);
 }
 
 .setting-value {
   font-size: 26rpx;
-  color: #999;
+  color: var(--color-text-muted);
 }
 
 .setting-arrow {
@@ -64,8 +64,9 @@
 }
 
 .action-text.danger {
-  color: #ff4d4f;
+  color: var(--color-error);
   background: #fff1f0;
+  border-radius: var(--radius-sm);
 }
 
 .footer-info {

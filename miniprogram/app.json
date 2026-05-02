@@ -53,6 +53,7 @@
   "debug": false,
   "sitemapLocation": "sitemap.json",
   "style": "v2",
+  "lazyCodeLoading": "requiredComponents",
   "entryPagePath": "pages/index/index",
   "requiredPrivateInfos": [],
   "permission": {},

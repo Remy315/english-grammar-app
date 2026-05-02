@@ -15,17 +15,31 @@
 }
 
 .progress-bar {
-  height: 6rpx;
+  height: 8rpx;
   background: #f0f0f0;
-  border-radius: 3rpx;
+  border-radius: 4rpx;
   overflow: hidden;
 }
 
 .progress-fill {
   height: 100%;
-  background: var(--color-primary);
-  border-radius: 3rpx;
-  transition: width 0.3s;
+  background: linear-gradient(90deg, var(--color-gradient-start), var(--color-gradient-end));
+  border-radius: 4rpx;
+  transition: width 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  position: relative;
+  overflow: hidden;
+}
+
+/* 进度条流动光效 */
+.progress-fill::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -50%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  animation: shimmer 2s ease-in-out infinite;
 }
 
 .question-area {
@@ -52,9 +66,10 @@
   justify-content: space-between;
   padding: 20rpx 24rpx;
   border: 2rpx solid #e8e8e8;
-  border-radius: 12rpx;
+  border-radius: var(--radius-md);
   margin-bottom: 12rpx;
   transition: all 0.2s;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.02);
 }
 
 .option-item:active {
@@ -67,18 +82,18 @@
 }
 
 .option-item.correct {
-  border-color: #52c41a;
+  border-color: var(--color-success);
   background: #f0f9f0;
 }
 
 .option-item.wrong {
-  border-color: #ff4d4f;
+  border-color: var(--color-error);
   background: #fff1f0;
 }
 
 .option-text {
   font-size: 28rpx;
-  color: #333;
+  color: var(--color-text);
   flex: 1;
 }
 
@@ -89,11 +104,11 @@
 }
 
 .option-item.correct .option-indicator {
-  color: #52c41a;
+  color: var(--color-success);
 }
 
 .option-item.wrong .option-indicator {
-  color: #ff4d4f;
+  color: var(--color-error);
 }
 
 /* 填空区域 */
