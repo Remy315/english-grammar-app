@@ -33,7 +33,19 @@ const GRAMMAR_CACHE_TTL = 30 * 60 * 1000; // 30分钟
 const GRAMMAR_CACHE_MAX_SIZE = 300;
 const MAX_TEXT_LENGTH = 5000;
 
+// LanguageTool 重试配置
+const LT_MAX_RETRIES = 3;
+const LT_RETRY_DELAY_BASE = 1000; // 基础延迟 1秒
+const LT_API_TIMEOUT = 5000; // 单次请求超时
+
 const LANGUAGETOOL_API_URL = process.env.LANGUAGETOOL_API_URL || 'https://api.languagetool.org/v2/check';
+
+/**
+ * 延迟函数（用于重试间隔）
+ */
+function delay(ms: number): Promise<void> {
+  return new Promise(resolve => setTimeout(resolve, ms));
+}
 
 /**
  * 清理过期缓存
@@ -78,70 +90,86 @@ interface LTMatch {
 }
 
 /**
- * 调用 LanguageTool 公共 API 进行语法检查
+ * 调用 LanguageTool 公共 API 进行语法检查（带重试机制）
  * 免费，无需 API Key
  */
 async function checkWithLanguageTool(text: string): Promise<{ matches: GrammarMatch[]; corrected: string } | null> {
-  try {
-    const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 5000);
+  let lastError: Error | null = null;
 
-    const resp = await fetch(LANGUAGETOOL_API_URL, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: `text=${encodeURIComponent(text)}&language=en-US&enabledOnly=false`,
-      signal: controller.signal,
-    });
-    clearTimeout(timeout);
+  for (let attempt = 0; attempt < LT_MAX_RETRIES; attempt++) {
+    try {
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), LT_API_TIMEOUT);
 
-    if (!resp.ok) {
-      console.warn(`⚠️ LanguageTool API returned ${resp.status}`);
-      return null;
-    }
-
-    const data = await resp.json() as { matches: LTMatch[] };
-    const matches: GrammarMatch[] = [];
-    let correctedText = text;
-
-    // 从后往前排序，逐个应用替换
-    const sorted = data.matches
-      .filter(m => m.replacements && m.replacements.length > 0)
-      .sort((a, b) => b.offset - a.offset);
-
-    for (const m of sorted) {
-      const { offset, length, replacements, message, rule } = m;
-      const original = text.substring(offset, offset + length);
-      const replacement = replacements[0].value;
-
-      if (!original || !replacement) continue;
-
-      matches.push({
-        original,
-        replacement,
-        index: offset,
-        length,
-        type: mapLTType(rule.category.id, rule.issueType),
-        message,
-        context: buildContext(text, offset, length),
+      const resp = await fetch(LANGUAGETOOL_API_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: `text=${encodeURIComponent(text)}&language=en-US&enabledOnly=false`,
+        signal: controller.signal,
       });
+      clearTimeout(timeout);
 
-      correctedText =
-        correctedText.substring(0, offset) +
-        replacement +
-        correctedText.substring(offset + length);
-    }
+      if (!resp.ok) {
+        console.warn(`⚠️ LanguageTool API returned ${resp.status}`);
+        // HTTP 错误不重试（非瞬态错误）
+        return null;
+      }
 
-    matches.sort((a, b) => a.index - b.index);
-    console.log(`✅ LanguageTool found ${matches.length} issues`);
-    return { matches, corrected: correctedText };
-  } catch (err: any) {
-    if (err.name === 'AbortError') {
-      console.warn('⚠️ LanguageTool API timed out');
-    } else {
-      console.warn('⚠️ LanguageTool API error:', err.message);
+      const data = await resp.json() as { matches: LTMatch[] };
+      const matches: GrammarMatch[] = [];
+      let correctedText = text;
+
+      // 从后往前排序，逐个应用替换
+      const sorted = data.matches
+        .filter(m => m.replacements && m.replacements.length > 0)
+        .sort((a, b) => b.offset - a.offset);
+
+      for (const m of sorted) {
+        const { offset, length, replacements, message, rule } = m;
+        const original = text.substring(offset, offset + length);
+        const replacement = replacements[0].value;
+
+        if (!original || !replacement) continue;
+
+        matches.push({
+          original,
+          replacement,
+          index: offset,
+          length,
+          type: mapLTType(rule.category.id, rule.issueType),
+          message,
+          context: buildContext(text, offset, length),
+        });
+
+        correctedText =
+          correctedText.substring(0, offset) +
+          replacement +
+          correctedText.substring(offset + length);
+      }
+
+      matches.sort((a, b) => a.index - b.index);
+      console.log(`✅ LanguageTool found ${matches.length} issues (attempt ${attempt + 1})`);
+      return { matches, corrected: correctedText };
+    } catch (err: any) {
+      lastError = err;
+      
+      if (err.name === 'AbortError') {
+        console.warn(`⚠️ LanguageTool attempt ${attempt + 1}/${LT_MAX_RETRIES} timed out`);
+      } else {
+        console.warn(`⚠️ LanguageTool attempt ${attempt + 1}/${LT_MAX_RETRIES} error:`, err.message);
+      }
+
+      // 如果不是最后一次尝试，等待后重试
+      if (attempt < LT_MAX_RETRIES - 1) {
+        const delayMs = LT_RETRY_DELAY_BASE * Math.pow(2, attempt);
+        console.log(`🔄 Retrying LanguageTool in ${delayMs}ms...`);
+        await delay(delayMs);
+      }
     }
-    return null;
   }
+
+  console.warn(`❌ LanguageTool failed after ${LT_MAX_RETRIES} attempts:`, lastError?.message);
+  return null;
 }
 
 function mapLTType(category: string, issueType: string): string {
@@ -168,8 +196,9 @@ function buildContext(text: string, index: number, length: number): string {
  * 策略：先取 LT 结果，再用本地规则补漏（按位置去重）
  */
 function mergeResults(
-  ltResult: { matches: GrammarMatch[] } | null,
-  localResult: { matches: GrammarMatch[]; corrected: string }
+  ltResult: { matches: GrammarMatch[]; corrected?: string } | null,
+  localResult: { matches: GrammarMatch[]; corrected: string },
+  originalText: string
 ): { matches: GrammarMatch[]; corrected: string; provider: string } {
   if (!ltResult || ltResult.matches.length === 0) {
     return { ...localResult, provider: 'local' };
@@ -203,9 +232,10 @@ function mergeResults(
   // 按位置排序
   merged.sort((a, b) => a.index - b.index);
 
-  // 生成修正文本（从后往前替换）
-  let corrected = ltResult.correctedText || localResult.corrected;
+  // 从原始文本重新构建修正文本（避免重复替换）
+  // 对所有匹配（LT + 本地）从后往前应用到原始文本
   const sortedForReplace = [...merged].sort((a, b) => b.index - a.index);
+  let corrected = originalText;
   for (const m of sortedForReplace) {
     corrected =
       corrected.substring(0, m.index) +
@@ -264,7 +294,7 @@ router.post(
       ]);
 
       // 合并结果
-      const { matches, corrected, provider } = mergeResults(ltResult, localResult);
+      const { matches, corrected, provider } = mergeResults(ltResult, localResult, text);
 
       console.log(`✅ Grammar check complete (${provider}): ${matches.length} issues found`);
 

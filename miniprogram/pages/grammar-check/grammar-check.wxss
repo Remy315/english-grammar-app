@@ -95,6 +95,30 @@
   margin-right: 12rpx;
 }
 
+.tag-error {
+  background: #fff1f0;
+  color: #ff4d4f;
+  padding: 2rpx 12rpx;
+  border-radius: 6rpx;
+  font-size: 22rpx;
+}
+
+.tag-warning {
+  background: #fffbe6;
+  color: #d48806;
+  padding: 2rpx 12rpx;
+  border-radius: 6rpx;
+  font-size: 22rpx;
+}
+
+.tag-info {
+  background: #e6f7ff;
+  color: #1890ff;
+  padding: 2rpx 12rpx;
+  border-radius: 6rpx;
+  font-size: 22rpx;
+}
+
 .match-original {
   font-size: 28rpx;
   color: #ff4d4f;

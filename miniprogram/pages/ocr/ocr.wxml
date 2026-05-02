@@ -59,4 +59,5 @@
       <text class="error-message">{{errorMessage}}</text>
     </view>
   </block>
+  <floating-btn />
 </view>

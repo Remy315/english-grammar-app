@@ -55,5 +55,8 @@
   "style": "v2",
   "entryPagePath": "pages/index/index",
   "requiredPrivateInfos": [],
-  "permission": {}
+  "permission": {},
+  "usingComponents": {
+    "floating-btn": "components/floating-btn/floating-btn"
+  }
 }

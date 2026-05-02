@@ -86,4 +86,5 @@
     </view>
     <text class="footer-copy">Grammar汪 © 2025</text>
   </view>
+  <floating-btn />
 </view>

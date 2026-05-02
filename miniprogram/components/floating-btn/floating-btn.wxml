@@ -1,0 +1,80 @@
+<!-- 可拖拽悬浮按钮 -->
+<movable-area class="floating-area">
+  <movable-view
+    class="floating-btn {{loading ? 'loading' : ''}}"
+    direction="all"
+    x="{{btnX}}"
+    y="{{btnY}}"
+    inertia="{{false}}"
+    out-of-bounds="{{false}}"
+    damping="20"
+    friction="10"
+    bindtap="onBtnTap"
+  >
+    <text class="btn-icon">{{loading ? '⏳' : '✏️'}}</text>
+  </movable-view>
+</movable-area>
+
+<!-- 结果弹窗 -->
+<view class="result-overlay {{showResult ? 'visible' : ''}}" catchtouchmove>
+  <view class="result-card">
+    <!-- 头部 -->
+    <view class="card-header">
+      <text class="card-title">✏️ 语法纠正</text>
+      <text class="card-close" bindtap="closeResult">✕</text>
+    </view>
+
+    <!-- 加载状态 -->
+    <block wx:if="{{loading}}">
+      <view class="loading-state">
+        <text class="loading-text">正在检查语法...</text>
+      </view>
+    </block>
+
+    <!-- 结果内容 -->
+    <block wx:elif="{{!loading && showResult && !showError}}">
+      <view class="result-body">
+        <view class="text-block">
+          <view class="block-label">
+            <text>原文</text>
+            <text class="block-badge">{{matchCount}} 个问题</text>
+          </view>
+          <scroll-view class="block-scroll" scroll-y>
+            <text class="block-text original">{{originalText}}</text>
+          </scroll-view>
+        </view>
+        <view class="text-block corrected-block">
+          <view class="block-label">
+            <text>✅ 纠正后</text>
+          </view>
+          <scroll-view class="block-scroll" scroll-y>
+            <text class="block-text corrected">{{correctedText}}</text>
+          </scroll-view>
+        </view>
+      </view>
+      <view class="card-actions">
+        <button class="action-btn primary" bindtap="copyCorrected">📋 复制纠正文本</button>
+      </view>
+    </block>
+
+    <!-- 错误提示 -->
+    <block wx:elif="{{!loading && showError}}">
+      <view class="error-state">
+        <text class="error-text">{{errorMsg}}</text>
+      </view>
+    </block>
+
+    <!-- 操作按钮组（有结果或错误时都显示重新检查） -->
+    <block wx:if="{{showResult && !loading}}">
+      <view class="card-actions">
+        <button class="action-btn secondary" bindtap="retryCheck">🔄 重新检查</button>
+        <button class="action-btn secondary" bindtap="closeResult">关闭</button>
+      </view>
+    </block>
+
+    <!-- 底部提示 -->
+    <view class="card-tip">
+      <text>💡 先复制一段英文文本，再点击 ✏️ 按钮</text>
+    </view>
+  </view>
+</view>

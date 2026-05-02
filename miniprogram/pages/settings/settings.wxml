@@ -75,4 +75,5 @@
   <view class="footer-info">
     <text class="footer-api-url">API: {{apiUrl}}</text>
   </view>
+  <floating-btn />
 </view>

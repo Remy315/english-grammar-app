@@ -39,4 +39,5 @@
       <text class="policy-text">我们保留随时修改本协议的权利。修改后的协议将在应用内公布，继续使用本应用即表示您接受修改后的协议。</text>
     </view>
   </view>
+  <floating-btn />
 </view>

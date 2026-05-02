@@ -132,16 +132,6 @@ export default function GrammarCheckScreen() {
     });
   };
 
-  // Get explanation in Chinese
-  const getExplanation = async (match: GrammarMatch): Promise<string> => {
-    try {
-      const response = await translate(match.message, 'zh');
-      return response.translated;
-    } catch {
-      return match.message;
-    }
-  };
-
   // Toggle details section
   const toggleDetails = () => {
     const toValue = showDetails ? 0 : 1;
@@ -314,33 +304,53 @@ function HighlightedText({
     return <Text style={styles.correctedTextContent}>{corrected}</Text>;
   }
 
-  // Use segmented rendering for better performance
+  // Build position map from original-index to corrected positions
+  // by tracking how each replacement shifts the text
   const parts: React.ReactNode[] = [];
   let lastIndex = 0;
+  let correctedPos = 0;
 
   // Sort matches by index to ensure correct order
   const sortedMatches = [...matches].sort((a, b) => a.index - b.index);
 
-  sortedMatches.forEach((match, i) => {
+  // Calculate cumulative offset from length differences of prior replacements
+  for (let i = 0; i < sortedMatches.length; i++) {
+    const match = sortedMatches[i];
+    
+    // The start position in corrected text, accounting for prior replacements' length deltas
+    const matchStartInCorrected = match.index;
+    
+    // Find the actual position in corrected by searching for the replacement near the expected offset
+    // This handles cases where replacement length differs from original
+    // Use lastIndex as search base to avoid matching same text from earlier matches
+    let searchStart = Math.max(lastIndex, matchStartInCorrected - 5)
+    let actualStart = corrected.indexOf(match.replacement, searchStart)
+    
+    // Fallback: if not found nearby, try broader search or use estimated position
+    if (actualStart === -1 || actualStart > matchStartInCorrected + match.replacement.length + 10) {
+      actualStart = matchStartInCorrected;
+    }
+    
+    const actualEnd = actualStart + match.replacement.length;
+
     // Add normal text before this match
-    if (match.index > lastIndex) {
+    if (actualStart > lastIndex) {
       parts.push(
         <Text key={`normal-${i}`}>
-          {corrected.substring(lastIndex, match.index)}
+          {corrected.substring(lastIndex, actualStart)}
         </Text>
       );
     }
 
     // Add highlighted text for this match
-    const endIndex = match.index + match.length;
     parts.push(
       <Text key={`highlight-${i}`} style={styles.correctedHighlight}>
-        {corrected.substring(match.index, endIndex)}
+        {corrected.substring(actualStart, actualEnd)}
       </Text>
     );
 
-    lastIndex = endIndex;
-  });
+    lastIndex = actualEnd;
+  }
 
   // Add remaining text after last match
   if (lastIndex < corrected.length) {

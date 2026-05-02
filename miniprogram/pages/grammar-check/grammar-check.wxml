@@ -37,7 +37,7 @@
     <view class="card">
       <view class="section-header">
         <text class="section-title">检查结果</text>
-        <text class="match-count">发现 {{result.matchCount}} 处问题</text>
+        <text class="match-count">发现 {{result.matchCount || 0}} 处问题</text>
       </view>
 
       <view class="result-section">
@@ -56,8 +56,8 @@
         wx:for-item="match"
       >
         <view class="match-header">
-          <text class="match-tag tag tag-{{match.type === 'spelling' ? 'error' : 'warning'}}">
-            {{match.type === 'spelling' ? '拼写' : '语法'}}
+          <text class="match-tag tag tag-{{match.type === 'spelling' ? 'error' : match.type === 'punctuation' || match.type === 'capitalization' ? 'info' : 'warning'}}">
+            {{match.type === 'spelling' ? '拼写' : match.type === 'punctuation' ? '标点' : match.type === 'capitalization' ? '大写' : match.type === 'style' ? '风格' : '语法'}}
           </text>
           <text class="match-original">{{match.original}}</text>
           <text class="match-arrow">→</text>
@@ -81,4 +81,5 @@
       </view>
     </view>
   </block>
+  <floating-btn />
 </view>

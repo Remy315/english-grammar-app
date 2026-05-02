@@ -38,4 +38,5 @@
       <text class="policy-text">邮箱：privacy@grammarfloat.com</text>
     </view>
   </view>
+  <floating-btn />
 </view>
